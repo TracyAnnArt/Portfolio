@@ -12,7 +12,6 @@ export const friendlyFeathers: Project = {
     'Exploring a bird-first app that brings care discovery, adoption, species information, and community into one experience.',
   cover: { src: 'homepage-covers/friendly-feathers.jpg', alt: 'Friendly Feathers bird-care app concept screens' },
   hero: { src: 'FriendlyFeathers/FriendlyFeathers_Hero_Image.png', alt: 'Friendly Feathers bird-care app concept screens' },
-  previewVideo: 'FriendlyFeathers/FriendlyFeathers.mp4',
   accent: '#E9EEF2',
   role: 'Solo UX/UI designer · end to end',
   tools: 'Figma, Adobe Photoshop',

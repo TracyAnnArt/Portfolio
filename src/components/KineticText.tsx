@@ -25,7 +25,7 @@ export function KineticText({ text, as = 'h1', className, delay = 0, interactive
               <motion.span
                 key={c}
                 className={`${styles.char} ${interactive ? styles.interactive : ''}`}
-                initial={reduced ? false : { y: '110%', rotate: 6 }}
+                initial={reduced ? false : { y: '140%', rotate: 6 }}
                 animate={{ y: '0%', rotate: 0 }}
                 transition={{ duration: 0.9, delay: delay + i * 0.025, ease: [0.22, 1, 0.36, 1] }}
               >

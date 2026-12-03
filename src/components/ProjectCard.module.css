@@ -25,27 +25,6 @@
   transform: scale(1.05);
 }
 
-.preview {
-  position: absolute;
-  inset: 0;
-  display: grid;
-  place-items: center;
-  padding: 8%;
-  background: color-mix(in srgb, var(--ink) 55%, transparent);
-  backdrop-filter: blur(0.6rem);
-}
-.preview > div {
-  width: auto;
-  max-height: 100%;
-  border-radius: var(--radius-m);
-  box-shadow: var(--shadow);
-}
-.preview video {
-  max-height: 100%;
-  width: auto;
-  max-width: 100%;
-}
-
 .number {
   position: absolute;
   top: var(--space-s);

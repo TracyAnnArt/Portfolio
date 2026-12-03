@@ -1,0 +1,98 @@
+.wheel {
+  --card: clamp(14rem, 28vw, 22rem);
+  display: grid;
+  gap: var(--space-s);
+  /* full bleed out of the 10% content band */
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+}
+
+.stage {
+  position: relative;
+  height: calc(var(--card) * 1.2);
+  overflow: clip;
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+}
+.stage:active {
+  cursor: grabbing;
+}
+
+.ring {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Every card pivots around one shared point far below, which draws the curve. */
+.card {
+  position: absolute;
+  top: 1.25rem;
+  left: calc(50% - var(--card) / 2);
+  width: var(--card);
+  transform-origin: 50% calc(var(--card) * 3.6);
+}
+
+.link {
+  display: block;
+  overflow: hidden;
+  border-radius: var(--radius-l);
+  transition: translate 0.4s var(--ease-out), scale 0.4s var(--ease-out);
+}
+.link:hover,
+.link:focus-visible {
+  translate: 0 -0.75rem;
+  scale: 1.03;
+}
+.link > span {
+  background: transparent;
+}
+.link img {
+  pointer-events: none;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  padding-inline: var(--inset);
+}
+
+.round,
+.title {
+  display: inline-grid;
+  place-items: center;
+  height: 2.75rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+.round {
+  width: 2.75rem;
+  padding: 0;
+  font-size: var(--step--1);
+}
+.title {
+  min-width: 12rem;
+  padding-inline: 1rem;
+  font-family: var(--font-display);
+  font-weight: 600;
+  text-decoration: none;
+}
+.round:hover,
+.title:hover {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+@media (max-width: 30rem) {
+  .title {
+    min-width: 0;
+    font-size: var(--step--1);
+  }
+}

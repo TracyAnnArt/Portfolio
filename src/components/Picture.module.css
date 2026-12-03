@@ -16,6 +16,15 @@
   transform: scale(1.15);
 }
 
+/* Remove the preview once the image has faded in, or it glows through transparent areas. */
+.placeholderDone {
+  visibility: hidden;
+  opacity: 0;
+  transition:
+    opacity 0.2s ease 0.5s,
+    visibility 0s linear 0.7s;
+}
+
 .img {
   position: relative;
   width: 100%;

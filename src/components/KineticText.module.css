@@ -7,8 +7,9 @@
 .word {
   display: inline-flex;
   overflow: hidden;
-  padding-block: 0.08em;
-  margin-block: -0.08em;
+  /* room below the baseline so descenders (y, g, p) are not clipped */
+  padding-block: 0.08em 0.25em;
+  margin-block: -0.08em -0.25em;
 }
 
 .char {

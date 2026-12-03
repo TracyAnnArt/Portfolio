@@ -13,6 +13,9 @@ body.project-page nav.header--navbar > .container,
 body.project-page nav.header--navbar > .container.nav-shell,
 body.project-page .header--navbar > .container,
 body.project-page .header--navbar > .container.nav-shell {
+  max-width: none !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
   padding-left: 3% !important;
   padding-right: 3% !important;
   box-sizing: border-box;
@@ -862,7 +865,7 @@ img {
 
 .portfolio-home .banner--item > .container {
   width: 100%;
-  max-width: 1280px;
+  max-width: none;
 }
 
 .portfolio-home .hero-eyebrow,
@@ -878,6 +881,8 @@ img {
 
 .portfolio-home .banner--content .hero-eyebrow {
   color: var(--portfolio-accent);
+  font-size: clamp(1.2rem, 1.4vw, 1.35rem);
+  letter-spacing: .13em;
   margin: 0 0 1.1rem;
 }
 
@@ -911,7 +916,7 @@ img {
   border: 1px solid var(--portfolio-accent);
   border-radius: 999px;
   color: var(--portfolio-ink);
-  font-size: 1rem;
+  font-size: 1.3rem;
   font-weight: 700;
   padding: 1rem 1.5rem;
   text-transform: none;
@@ -944,11 +949,12 @@ img {
 }
 
 .portfolio-home .section--title .section-eyebrow {
+  font-size: clamp(2.2rem, 4.5vw, 4rem);
   margin: 0 0 .65rem;
 }
 
 .portfolio-home .section--title h2 {
-  font-size: clamp(2.2rem, 4.5vw, 4rem);
+  font-size: .76rem !important;
   letter-spacing: -.045em;
   line-height: 1.04;
   text-wrap: balance;
@@ -1354,12 +1360,17 @@ img {
     line-height: 1.04 !important;
   }
 
+  .portfolio-home .banner--content .hero-eyebrow {
+    font-size: clamp(1.15rem, 3.8vw, 1.25rem) !important;
+    letter-spacing: .1em;
+  }
+
   .portfolio-home .hero-actions .btn--primary {
     width: auto !important;
     margin-top: 0 !important;
     padding: 1rem 1.5rem !important;
     border-radius: 999px !important;
-    font-size: 1rem !important;
+    font-size: 1.3rem !important;
   }
 
   .portfolio-home .banner--content .hero-intro {

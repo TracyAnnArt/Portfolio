@@ -46,7 +46,7 @@ export function Picture({ image, sizes = '100vw', priority, fit = 'contain', rat
 
   return (
     <span className={`${styles.frame} ${className ?? ''}`} style={frameStyle}>
-      <img className={styles.placeholder} src={entry.placeholder} alt="" aria-hidden="true" />
+      <img className={`${styles.placeholder} ${loaded ? styles.placeholderDone : ''}`} src={entry.placeholder} alt="" aria-hidden="true" />
       {entry.type === 'svg' ? (
         <img {...common} src={publicUrl(entry.file)} />
       ) : (

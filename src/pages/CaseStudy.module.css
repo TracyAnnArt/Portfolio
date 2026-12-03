@@ -203,13 +203,6 @@
   line-height: 1;
   letter-spacing: -0.03em;
 }
-.nextTitle span {
-  display: inline-block;
-  transition: transform 0.4s var(--ease-out);
-}
-.nextLink:hover .nextTitle span {
-  transform: translateX(0.4rem);
-}
 .nextSummary {
   max-width: 44ch;
   margin-top: var(--space-s);

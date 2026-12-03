@@ -59,8 +59,6 @@ export interface Project {
   intro: string;
   cover: ImageRef;
   hero: ImageRef;
-  /** Short muted loop shown when hovering the card. */
-  previewVideo?: string;
   /** Card / accent background colour. */
   accent: string;
   role: string;
@@ -81,7 +79,12 @@ export interface Profile {
   availability: string;
   email: string;
   resumeUrl: string;
+  /** Small round avatar in the navigation. */
   photo: ImageRef;
+  /** Main photo on the About page. */
+  aboutPhoto: ImageRef;
+  /** Larger portrait shown on the home page, just before the About section. */
+  portrait: ImageRef;
   eyebrow: string;
   headline: string;
   intro: string;

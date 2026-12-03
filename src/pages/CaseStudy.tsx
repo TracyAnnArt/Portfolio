@@ -135,7 +135,7 @@ export default function CaseStudy() {
           <div>
             <p className="eyebrow">Next project</p>
             <p className={styles.nextTitle}>
-              {next.title} <span aria-hidden="true">→</span>
+              {next.title}
             </p>
             <p className={styles.nextSummary}>{next.summary}</p>
           </div>

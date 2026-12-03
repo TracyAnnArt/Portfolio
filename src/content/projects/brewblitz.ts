@@ -12,7 +12,6 @@ export const brewblitz: Project = {
     'Bringing pickup ordering, home subscriptions, and rewards together for people fitting good coffee into busy routines.',
   cover: { src: 'homepage-covers/brewblitz.jpg', alt: 'BrewBlitz mobile coffee ordering and subscription product concept' },
   hero: { src: 'brewblitz/BrewBlitz_Hero_Landscape.png', alt: 'BrewBlitz coffee ordering app displayed on a phone' },
-  previewVideo: 'brewblitz/Video/Pickup_Order_Mockup_V2.mp4',
   accent: '#EBD6B5',
   role: 'Product designer · end to end (UX research, brand identity & UI systems)',
   tools: 'Adobe XD, Photoshop, Illustrator',

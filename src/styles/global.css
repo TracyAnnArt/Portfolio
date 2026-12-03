@@ -4,6 +4,19 @@
  * fluid units (rem / % / vw / clamp), 10% inset content band, 1px only for hairlines.
  */
 
+/*
+ * Fraunces' capital J has a wavy stem that reads as crooked. Take just that one
+ * letter (U+004A) from Newsreader; every other character falls through to Fraunces.
+ */
+@font-face {
+  font-family: 'Display J';
+  src: url('../../node_modules/@fontsource-variable/newsreader/files/newsreader-latin-opsz-normal.woff2') format('woff2-variations');
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+004A;
+}
+
 :root {
   /* palette — "paper" (default) */
   --ink: #20231f;
@@ -15,10 +28,9 @@
   --accent-soft: #e6f4a8;
   --on-accent: #20231f;
   --olive: #57651f;
-  --shadow: 0 1.5rem 3rem -1.5rem rgb(20 24 18 / 0.25);
 
   /* type */
-  --font-display: 'Fraunces Variable', 'Iowan Old Style', Georgia, serif;
+  --font-display: 'Display J', 'Fraunces Variable', 'Iowan Old Style', Georgia, serif;
   --font-body: 'Lato', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --step--1: clamp(0.8rem, 0.78rem + 0.1vw, 0.875rem);
   --step-0: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
@@ -63,7 +75,6 @@
   --surface: #1b1e1a;
   --line: rgb(236 239 230 / 0.12);
   --olive: #c4dd5a;
-  --shadow: 0 1.5rem 3rem -1.5rem rgb(0 0 0 / 0.6);
   color-scheme: dark;
 }
 
@@ -219,12 +230,6 @@ button {
 }
 .btn-ghost:hover {
   border-color: var(--ink);
-}
-.btn .arrow {
-  transition: transform 0.3s var(--ease-out);
-}
-.btn:hover .arrow {
-  transform: translate(0.15em, -0.15em);
 }
 
 @media (prefers-reduced-motion: reduce) {

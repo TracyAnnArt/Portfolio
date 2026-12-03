@@ -7,12 +7,10 @@ interface Props {
   src: string;
   label: string;
   className?: string;
-  /** Hide the pause button (e.g. short hover previews). */
-  bare?: boolean;
 }
 
 /** Muted looping video that only plays while on screen. Respects reduced motion. */
-export function Video({ src, label, className, bare }: Props) {
+export function Video({ src, label, className }: Props) {
   const entry = getMedia(src);
   const ref = useRef<HTMLVideoElement>(null);
   const reduced = useReducedMotion();
@@ -57,8 +55,7 @@ export function Video({ src, label, className, bare }: Props) {
       >
         <source src={url} type={entry.mime ?? 'video/mp4'} />
       </video>
-      {!bare && (
-        <button
+      <button
           type="button"
           className={styles.toggle}
           onClick={() => setPaused((p) => !p)}
@@ -70,7 +67,6 @@ export function Video({ src, label, className, bare }: Props) {
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z" fill="currentColor" /></svg>
           )}
         </button>
-      )}
     </div>
   );
 }

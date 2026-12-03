@@ -12,7 +12,6 @@ export const ruinenlust: Project = {
     'A travel platform concept that guides history enthusiasts from discovering a guided expedition to reserving a place.',
   cover: { src: 'homepage-covers/ruinenlust.jpg', alt: 'RuinenLust Expeditions travel booking website concept' },
   hero: { src: 'RLE/RLE Hero Image.png', alt: 'RuinenLust Expeditions travel booking website concept' },
-  previewVideo: 'RLE/videos/Videos/Home Page Scroll Final.webm',
   accent: '#DCD3C4',
   role: 'UX/UI and brand designer',
   tools: 'Figma, Adobe Photoshop, Adobe Illustrator',

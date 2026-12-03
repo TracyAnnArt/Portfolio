@@ -20,16 +20,16 @@ export default function About() {
           ))}
           <Reveal delay={0.5} className={styles.ctas}>
             <a className="btn btn-primary" href={profile.resumeUrl} target="_blank" rel="noreferrer">
-              View resume <span className="arrow" aria-hidden="true">↗</span>
+              View resume
               <span className="visually-hidden"> (opens in a new tab)</span>
             </a>
             <a className="btn btn-ghost" href={`mailto:${profile.email}`}>
-              Email Tracy <span className="arrow" aria-hidden="true">↗</span>
+              Email Tracy
             </a>
           </Reveal>
         </div>
         <Reveal delay={0.2} className={styles.photo}>
-          <Picture image={profile.photo} fit="cover" ratio="4 / 5" sizes="(min-width: 56rem) 35vw, 90vw" priority />
+          <Picture image={profile.aboutPhoto} fit="cover" ratio="4 / 5" sizes="(min-width: 56rem) 35vw, 90vw" priority />
         </Reveal>
       </header>
 
@@ -114,7 +114,7 @@ export default function About() {
             <Reveal as="li" key={c.title} delay={i * 0.05}>
               {c.url ? (
                 <a href={c.url} target="_blank" rel="noreferrer">
-                  {c.title} <span aria-hidden="true">↗</span>
+                  {c.title}
                 </a>
               ) : (
                 <span>{c.title}</span>

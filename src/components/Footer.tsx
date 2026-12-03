@@ -34,10 +34,10 @@ export function Footer() {
         </button>
         <div className={styles.buttons}>
           <a className="btn btn-primary" href={`mailto:${profile.email}`}>
-            Email Tracy <span className="arrow" aria-hidden="true">↗</span>
+            Email Tracy
           </a>
           <a className="btn btn-ghost" href={profile.resumeUrl} target="_blank" rel="noreferrer">
-            View resume <span className="arrow" aria-hidden="true">↗</span>
+            View resume
             <span className="visually-hidden"> (opens in a new tab)</span>
           </a>
         </div>

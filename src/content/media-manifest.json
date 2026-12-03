@@ -606,6 +606,48 @@
   "placeholder": "data:image/webp;base64,UklGRjoBAABXRUJQVlA4IC4BAABQCACdASoYADQAPu1mp06ppaMiMBgKATAdiWMAygMzcGCaaJbl5vsS+eM78myHV/eVgpu+cE/FCgDgf3lmcXCzo4ApxEpUNOx17mAA/u1imsS/JSjSsaXIK6g1YbVNK2wwzdM4VtuJcTHSsAH8cQJJJfgrcFY6tEogb1r1qWUxCaPAK7haVkP1MxJbwJxZimmanvj73R8m4eAiY8lDIJdQohBofFa0QQQHhvrm86uKsutvJiyWtRnjkdKvTU66hqJxmER4qc/HqirwAfcSUU/z/BOFyXAJJKeSY1jv4V6gQ5zBEl8MSilpp8Wm6KC1f/VIFU6nxGy16kZEfWdJMHivOuebsQX4bCySNcBn+kTqREa0ql0PwcWYtZjFfIsGPB0bWXm4uUgu9d4ixIAAAA==",
   "srcSize": 20337800
  },
+ "IMG_8067.JPG": {
+  "type": "image",
+  "w": 1024,
+  "h": 1024,
+  "srcset": [
+   {
+    "w": 480,
+    "file": "media/img-8067-jpg/img-8067-20e112-480.webp"
+   },
+   {
+    "w": 960,
+    "file": "media/img-8067-jpg/img-8067-20e112-960.webp"
+   },
+   {
+    "w": 1024,
+    "file": "media/img-8067-jpg/img-8067-20e112-1024.webp"
+   }
+  ],
+  "placeholder": "data:image/webp;base64,UklGRvoAAABXRUJQVlA4IO4AAABQBQCdASoYABgAPu1wsFIppiSiqAgBMB2JQBOmWhAppAAYGsPzUuc7aBfHENAmlQd9qAAA/sBxwlEJdB31Pj/iQ1isbsr6ED9GJjYSWOnvnnl4t+Fc+06ROiMg245z0Tg/RWW5H/9TrnVVCWXEZdMIwzX4t8qGCp8R4r9/UTkxQhQzruh1yLp4IrMBkV5PtPXrS5FeExOkBQdb3ym0hFZW+uH4asrmjTbGTgZpv8AujGkgjSu8tig2ySdhLgHr7jYt6QYdXe1oXRF8rKyY2fClWSM06xY4efUKYluPUwQocyW+ZuWrI32RP4Ps+iAA",
+  "srcSize": 119502
+ },
+ "IMG_8068.JPG": {
+  "type": "image",
+  "w": 1024,
+  "h": 1024,
+  "srcset": [
+   {
+    "w": 480,
+    "file": "media/img-8068-jpg/img-8068-0a7716-480.webp"
+   },
+   {
+    "w": 960,
+    "file": "media/img-8068-jpg/img-8068-0a7716-960.webp"
+   },
+   {
+    "w": 1024,
+    "file": "media/img-8068-jpg/img-8068-0a7716-1024.webp"
+   }
+  ],
+  "placeholder": "data:image/webp;base64,UklGRuoAAABXRUJQVlA4IN4AAADwBQCdASoYABgAPu1sqlGppaOiqAqpMB2JQBOmWg8c7AVzGd9PJEIciK39/6WGDPvCATXXWDw0AAD+5BbkfcbviHwjDGSG3ZyJ3WyfBXgTuhw9AEIy1RRqRIYecJeGry7vp7jT5Ke0ZD+BZ0klvLhIOU3gU3xZDjG7ahd4XBERRadNvR0MupaRThyNE/3IEyD6x4M57aat/Qs2JicxQpu4Fp74jz5q2quJ0Rl0rTj1e4busfHHnXcSH+RwxDRV2lG9Y2Jmp6N132qmnlVZ2gnvX9nYFwvc3Wtk4fHAUAA=",
+  "srcSize": 124395
+ },
  "IMG_8071.JPG": {
   "type": "image",
   "w": 1024,
