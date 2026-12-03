@@ -1,0 +1,25 @@
+.root {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.25em;
+}
+
+.word {
+  display: inline-flex;
+  overflow: hidden;
+  padding-block: 0.08em;
+  margin-block: -0.08em;
+}
+
+.char {
+  display: inline-block;
+  font-variation-settings: 'wght' var(--wght, 500), 'SOFT' var(--soft, 0), 'WONK' 0;
+  transition: font-variation-settings 0.5s var(--ease-out), color 0.4s ease;
+  will-change: transform;
+}
+
+.interactive:hover {
+  --wght: 900;
+  --soft: 100;
+  color: var(--olive);
+}

@@ -1,0 +1,334 @@
+/* ---------- hero ---------- */
+.hero {
+  display: grid;
+  gap: var(--space-m);
+  min-height: min(100svh, 62rem);
+  align-content: center;
+  padding-top: clamp(6.5rem, 12vh, 9rem);
+  padding-bottom: var(--space-l);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  justify-self: start;
+  padding: 0.45rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: var(--step--1);
+  font-weight: 700;
+}
+
+.pulse {
+  position: relative;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  background: #6cbf3c;
+}
+.pulse::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: inherit;
+  animation: ping 2s var(--ease-out) infinite;
+}
+@keyframes ping {
+  to {
+    transform: scale(2.6);
+    opacity: 0;
+  }
+}
+
+.name {
+  font-size: clamp(3.2rem, 1rem + 10.5vw, 11.5rem);
+  font-weight: 500;
+  line-height: 0.92;
+  letter-spacing: -0.045em;
+  cursor: default;
+}
+
+.heroGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.8fr);
+  align-items: end;
+  gap: var(--space-l);
+  margin-top: var(--space-s);
+}
+
+.heroCopy {
+  display: grid;
+  gap: var(--space-s);
+  max-width: 44rem;
+}
+
+.headline {
+  font-size: var(--step-3);
+  font-weight: 400;
+  line-height: 1.12;
+}
+
+.intro {
+  max-width: 54ch;
+  color: var(--muted);
+  font-size: var(--step-1);
+  line-height: 1.6;
+}
+
+.ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: var(--space-xs);
+}
+
+/* showcase card */
+.showcase {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 24rem;
+  margin-left: auto;
+}
+
+.showcaseLink {
+  position: relative;
+  display: grid;
+  overflow: hidden;
+  border-radius: var(--radius-l);
+  text-decoration: none;
+  box-shadow: var(--shadow);
+}
+
+.showcaseMedia {
+  grid-area: 1 / 1;
+}
+.showcaseMedia > span {
+  background: transparent;
+}
+
+.showcaseLabel {
+  position: absolute;
+  inset: auto 0.75rem 0.75rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+  padding: 0.65rem 0.9rem;
+  border-radius: var(--radius-m);
+  background: color-mix(in srgb, var(--paper) 88%, transparent);
+  backdrop-filter: blur(0.6rem);
+  color: var(--ink);
+}
+.showcaseLabel span {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.showcaseLabel strong {
+  font-family: var(--font-display);
+  font-weight: 600;
+}
+
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.4rem;
+}
+.dots button {
+  width: 0.5rem;
+  height: 0.5rem;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: var(--line);
+  cursor: pointer;
+  transition: width 0.4s var(--ease-out), background-color 0.3s ease;
+}
+.dots .dotActive {
+  width: 1.6rem;
+  background: var(--ink);
+}
+
+/* ---------- work ---------- */
+.work {
+  padding-block: var(--space-xl);
+}
+
+.sectionHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: var(--space-m);
+  margin-bottom: var(--space-l);
+}
+
+.sectionTitle {
+  max-width: 18ch;
+  margin-top: var(--space-xs);
+  font-size: var(--step-4);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+}
+.sectionTitle em {
+  font-style: italic;
+  color: var(--olive);
+  font-variation-settings: 'SOFT' 100, 'WONK' 1;
+}
+
+.sectionIntro {
+  max-width: 52ch;
+  margin-top: var(--space-s);
+  color: var(--muted);
+  font-size: var(--step-1);
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  padding: 0.35rem;
+  border: 1px solid var(--line);
+  border-radius: 1.6rem;
+}
+
+.filter {
+  position: relative;
+  padding: 0.55rem 1rem;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  font-size: var(--step--1);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.pill {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: var(--accent);
+}
+.filterLabel {
+  position: relative;
+}
+.filter[aria-pressed='true'] .filterLabel {
+  color: var(--on-accent);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-xl) var(--space-l);
+}
+.grid > :nth-child(even) {
+  margin-top: var(--space-xl);
+}
+
+/* ---------- about teaser ---------- */
+.about {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: var(--space-xl);
+  padding-block: var(--space-xl);
+}
+
+.aboutPhoto > span {
+  border-radius: var(--radius-l);
+}
+
+.aboutCopy {
+  display: grid;
+  gap: var(--space-l);
+  justify-items: start;
+}
+
+.process {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-s);
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.process li {
+  display: grid;
+  gap: 0.4rem;
+  padding: var(--space-m);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--surface);
+  transition: transform 0.4s var(--ease-out), border-color 0.3s ease;
+}
+.process li:hover {
+  transform: translateY(-0.25rem);
+  border-color: var(--olive);
+}
+.process h3 {
+  font-size: var(--step-1);
+}
+.process p {
+  color: var(--muted);
+  font-size: var(--step--1);
+}
+.stepNo {
+  font-size: var(--step--1);
+  font-weight: 700;
+  color: var(--olive);
+}
+
+/* ---------- testimonials ---------- */
+.testimonials {
+  padding-block: var(--space-xl);
+}
+.quotes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: var(--space-m);
+  margin-top: var(--space-m);
+}
+.quote {
+  margin: 0;
+  padding: var(--space-m);
+  border-radius: var(--radius-l);
+  background: var(--surface);
+}
+.quote blockquote {
+  margin: 0 0 var(--space-s);
+  font-family: var(--font-display);
+  font-size: var(--step-1);
+}
+.quote figcaption {
+  color: var(--muted);
+  font-size: var(--step--1);
+}
+
+@media (max-width: 56rem) {
+  .heroGrid,
+  .about {
+    grid-template-columns: 1fr;
+  }
+  .showcase {
+    margin-left: 0;
+    max-width: 22rem;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .grid > :nth-child(even) {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 30rem) {
+  .process {
+    grid-template-columns: 1fr;
+  }
+}

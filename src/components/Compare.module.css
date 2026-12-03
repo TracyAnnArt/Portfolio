@@ -1,0 +1,84 @@
+.compare {
+  position: relative;
+  max-width: 34rem;
+  margin-inline: auto;
+  overflow: hidden;
+  border-radius: var(--radius-m);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  user-select: none;
+}
+
+.layer {
+  background: var(--surface);
+}
+
+.before {
+  position: absolute;
+  inset: 0;
+  clip-path: inset(0 calc(100% - var(--pos)) 0 0);
+}
+.before > * {
+  height: 100%;
+}
+
+.handle {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--pos);
+  width: 0.15rem;
+  background: var(--accent);
+  translate: -50% 0;
+  pointer-events: none;
+}
+.handle span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 700;
+  translate: -50% -50%;
+  box-shadow: var(--shadow);
+}
+
+.range {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: ew-resize;
+}
+.range:focus-visible + .handle,
+.compare:has(.range:focus-visible) {
+  outline: 0.15rem solid var(--olive);
+  outline-offset: 0.2rem;
+}
+
+.tag {
+  position: absolute;
+  top: 0.75rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  background: rgb(20 24 18 / 0.72);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  pointer-events: none;
+}
+.tagBefore {
+  left: 0.75rem;
+}
+.tagAfter {
+  right: 0.75rem;
+}
