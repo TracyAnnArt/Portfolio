@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// Lists files under img/ that are not referenced by any HTML/CSS/JS file
-// (repo root, css/, js/, and src/ once the React app exists).
+// Lists files under img/ that are not referenced by the legacy site (legacy/)
+// or by the React content files (src/).
 // Usage: node scripts/find-unused-media.mjs [--out unused-media.txt]
 import fs from 'node:fs';
 import path from 'node:path';
@@ -20,19 +20,32 @@ const walk = (dir, filter, acc = []) => {
   return acc;
 };
 
-const sourceExt = /\.(html|css|js|mjs|jsx|ts|tsx|json)$/i;
-const sources = [
-  ...fs.readdirSync(root).filter((f) => sourceExt.test(f)).map((f) => path.join(root, f)),
-  ...['css', 'js', 'src'].flatMap((d) => walk(path.join(root, d), (p) => sourceExt.test(p))),
-];
-const text = sources.map((f) => fs.readFileSync(f, 'utf8')).join('\n');
-
-const refRe = /img\/[^"'()<>\n]*?\.(png|jpe?g|gif|svg|mp4|webm|mov|webp|avif)/gi;
+// Sources: the legacy static site (legacy/) and the React content (src/).
+// Legacy files reference "img/..." in attributes and url(); src/ content files
+// reference paths relative to img/ in plain quoted strings.
+const mediaExt = /\.(png|jpe?g|gif|svg|mp4|webm|mov|webp|avif)$/i;
 const refs = new Set();
-for (const m of text.matchAll(refRe)) {
-  let r = m[0];
+const add = (r) => {
   try { r = decodeURIComponent(r); } catch {}
-  refs.add(r.normalize('NFC'));
+  refs.add(r.replace(/^(\.\.\/)+/, '').normalize('NFC'));
+};
+
+const legacyFiles = walk(path.join(root, 'legacy'), (p) => /\.(html|css|js)$/i.test(p));
+const attrRe = /(?:src|href|poster|data-src)\s*=\s*(?:"([^"]+)"|'([^']+)')|url\(\s*(?:"([^"]+)"|'([^']+)'|([^)'"]+))\s*\)/gi;
+for (const f of legacyFiles) {
+  for (const m of fs.readFileSync(f, 'utf8').matchAll(attrRe)) {
+    const v = (m[1] ?? m[2] ?? m[3] ?? m[4] ?? m[5]).trim();
+    if (/^(\.\.\/)*img\//.test(v)) add(v);
+  }
+}
+
+const srcFiles = walk(path.join(root, 'src'), (p) => /\.(ts|tsx)$/.test(p));
+const strRe = /"([^"\n]+)"|'([^'\n]+)'|`([^`\n]+)`/g;
+for (const f of srcFiles) {
+  for (const m of fs.readFileSync(f, 'utf8').matchAll(strRe)) {
+    const v = (m[1] ?? m[2] ?? m[3]).trim();
+    if (mediaExt.test(v) && !/^(https?:|\/|data:)/.test(v)) add('img/' + v);
+  }
 }
 
 const all = walk(path.join(root, 'img'), (p) => path.basename(p) !== '.DS_Store')
@@ -62,6 +75,7 @@ for (const [k, g] of [...groups].sort((a, b) => b[1].bytes - a[1].bytes)) {
 }
 fs.writeFileSync(outFile, lines.join('\n'));
 const missing = [...refs].filter((r) => !all.includes(r));
+if (process.argv.includes("--missing")) console.log(missing.join("\n"));
 console.log(lines.slice(0, 3).join('\n'));
 console.log(`# Referenced but missing: ${missing.length}`);
 console.log(`Report written to ${path.relative(root, outFile)}`);
