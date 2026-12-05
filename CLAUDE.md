@@ -85,7 +85,7 @@ legacy/                    old static site (reference only, not deployed)
 ## Features
 
 **Home (`/`)**
-- Hero: the name in kinetic type (letters rise in; hover changes weight and softness), a role/location badge, the headline, an intro and two CTAs.
+- Hero (centred on one axis): the name in kinetic type (letters rise in; hover changes weight and softness), the project wheel, then the eyebrow, headline, intro and two CTAs grouped together. An availability badge appears above the name only when `profile.availability` is set.
 - Project wheel (`ProjectWheel.tsx`): the four covers on a curve. Turns by drag, sideways swipe, arrow keys or previous/next buttons; auto-turns with a pause button, and holds on hover or focus. Inspired by the curved featured-work row on spencergabor.work, built from scratch with Tracy's own images.
 - Selected work: filter tabs (All / Apps / Websites / Brand identity / Research) with an animated pill. Project cards show a cover, tags, summary, focus and deliverables. On hover every card behaves the same way (image zoom, italic title); cards intentionally have no video previews.
 - Capabilities and tools marquee (pauses on hover; shown as a static list with reduced motion).
