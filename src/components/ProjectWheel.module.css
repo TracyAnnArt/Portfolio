@@ -46,7 +46,7 @@
 .link:focus-visible {
   translate: 0 -0.75rem;
   scale: 1.03;
-  box-shadow: 0 0 1.25rem 0.25rem var(--accent);
+  box-shadow: 0 0 1.25rem 0.25rem var(--glow);
 }
 .link > span {
   background: transparent;

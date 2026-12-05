@@ -28,6 +28,8 @@
   --accent-soft: #e6f4a8;
   --on-accent: #20231f;
   --olive: #57651f;
+  /* project wheel hover glow: olive on light themes, lime on dark */
+  --glow: rgb(87 101 31 / 0.45);
 
   /* type */
   --font-display: 'Display J', 'Fraunces Variable', 'Iowan Old Style', Georgia, serif;
@@ -66,6 +68,7 @@
   --surface: #f8f1e4;
   --line: rgb(42 33 23 / 0.14);
   --olive: #5b5a1e;
+  --glow: rgb(91 90 30 / 0.45);
 }
 
 [data-theme='dark'] {
@@ -75,6 +78,7 @@
   --surface: #1b1e1a;
   --line: rgb(236 239 230 / 0.12);
   --olive: #c4dd5a;
+  --glow: var(--accent);
   color-scheme: dark;
 }
 
