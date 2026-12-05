@@ -7,7 +7,7 @@ export const profile: Profile = {
   // Leave empty to hide the availability badge in the hero.
   availability: '',
   email: 'tracyannjacot@gmail.com',
-  resumeUrl: 'https://drive.google.com/file/d/1UXbR1mWUMGW2MJZH7WY2UWZ2OGmXyKmF/view?usp=sharing',
+  resumeUrl: 'https://drive.google.com/file/d/1MEGFJT9DUxjHEH5ra_c_ot6nxc-w6wf_/view?usp=sharing',
   photo: { src: 'IMG_8071.JPG', alt: 'Portrait of Tracy Ann Jacot' },
   aboutPhoto: { src: 'IMG_8068.JPG', alt: 'Tracy Ann Jacot in a black blazer and brown shirt on a city street at dusk' },
   portrait: { src: 'IMG_8067.JPG', alt: 'Tracy Ann Jacot in a black blazer on a lamp-lit city street at night' },
