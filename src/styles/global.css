@@ -29,7 +29,7 @@
   --on-accent: #20231f;
   --olive: #57651f;
   /* project wheel hover glow: olive on light themes, lime on dark */
-  --glow: rgb(87 101 31 / 0.45);
+  --glow: #57651f;
 
   /* type */
   --font-display: 'Display J', 'Fraunces Variable', 'Iowan Old Style', Georgia, serif;
@@ -68,7 +68,7 @@
   --surface: #f8f1e4;
   --line: rgb(42 33 23 / 0.14);
   --olive: #5b5a1e;
-  --glow: rgb(91 90 30 / 0.45);
+  --glow: #5b5a1e;
 }
 
 [data-theme='dark'] {
