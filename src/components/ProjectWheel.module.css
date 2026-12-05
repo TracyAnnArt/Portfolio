@@ -9,7 +9,9 @@
 
 .stage {
   position: relative;
-  height: calc(var(--card) * 1.2);
+  /* extra 1.25rem above the cards so the hover glow is not clipped */
+  height: calc(var(--card) * 1.2 + 1.25rem);
+  margin-top: -1.25rem;
   overflow: clip;
   cursor: grab;
   touch-action: pan-y;
@@ -28,7 +30,7 @@
 /* Every card pivots around one shared point far below, which draws the curve. */
 .card {
   position: absolute;
-  top: 1.25rem;
+  top: 2.5rem;
   left: calc(50% - var(--card) / 2);
   width: var(--card);
   transform-origin: 50% calc(var(--card) * 3.6);
@@ -38,12 +40,13 @@
   display: block;
   overflow: hidden;
   border-radius: var(--radius-l);
-  transition: translate 0.4s var(--ease-out), scale 0.4s var(--ease-out);
+  transition: translate 0.4s var(--ease-out), scale 0.4s var(--ease-out), box-shadow 0.4s var(--ease-out);
 }
 .link:hover,
 .link:focus-visible {
   translate: 0 -0.75rem;
   scale: 1.03;
+  box-shadow: 0 0 1.25rem 0.25rem var(--accent);
 }
 .link > span {
   background: transparent;
