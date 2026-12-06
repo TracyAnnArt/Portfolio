@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { profile } from '../content/profile';
 import { Reveal } from './Reveal';
+import { trackResumeOpen } from '../lib/analytics';
 import styles from './Footer.module.css';
 
 export function Footer() {
@@ -23,6 +24,7 @@ export function Footer() {
         <h2 className={styles.title}>
           Let’s make something <em>clear, useful</em> &amp; human.
         </h2>
+        <p className={styles.note}>{profile.contactNote}</p>
       </Reveal>
 
       <Reveal delay={0.1} className={styles.actions}>
@@ -36,9 +38,9 @@ export function Footer() {
           <a className="btn btn-primary" href={`mailto:${profile.email}`}>
             Email Tracy
           </a>
-          <a className="btn btn-ghost" href={profile.resumeUrl} target="_blank" rel="noreferrer">
+          <a className="btn btn-ghost" href={profile.resumeUrl} target="_blank" rel="noreferrer" onClick={() => trackResumeOpen('footer')}>
             View resume
-            <span className="visually-hidden"> (opens in a new tab)</span>
+            <span className="visually-hidden"> (PDF, opens in a new tab)</span>
           </a>
         </div>
       </Reveal>

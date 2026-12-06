@@ -1,15 +1,15 @@
 import { useEffect, useState } from 'react';
 
 const THEMES = [
-  { id: 'paper', label: 'Paper', swatch: '#f7f7f3' },
-  { id: 'sand', label: 'Sand', swatch: '#efe4d0' },
   { id: 'dark', label: 'Night', swatch: '#121411' },
+  { id: 'paper', label: 'White', swatch: '#f7f7f3' },
+  { id: 'sand', label: 'Cream', swatch: '#efe4d0' },
 ] as const;
 type Theme = (typeof THEMES)[number]['id'];
 
-/** Cycles the site palette and remembers the choice. */
+/** Cycles the site palette (Night by default, then White and Cream) and remembers the choice. */
 export function ThemeToggle({ className }: { className?: string }) {
-  const [theme, setTheme] = useState<Theme>(() => (document.documentElement.dataset.theme as Theme) || 'paper');
+  const [theme, setTheme] = useState<Theme>(() => (document.documentElement.dataset.theme as Theme) || 'dark');
 
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
@@ -30,7 +30,7 @@ export function ThemeToggle({ className }: { className?: string }) {
       type="button"
       className={className}
       onClick={() => setTheme(next.id)}
-      aria-label={`Colour palette: ${THEMES[index].label}. Switch to ${next.label}`}
+      aria-label={`Color palette: ${THEMES[index].label}. Switch to ${next.label}`}
       title={`Switch to ${next.label}`}
     >
       <span aria-hidden="true" style={{ display: 'inline-flex', gap: '0.2rem' }}>

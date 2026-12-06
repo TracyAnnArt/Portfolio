@@ -5,7 +5,7 @@ import type { Project } from '../content/types';
 import { Picture } from './Picture';
 import styles from './ProjectWheel.module.css';
 
-/** Degrees between neighbouring cards on the wheel. */
+/** Degrees between neighboring cards on the wheel. */
 const STEP = 18;
 const AUTOPLAY_MS = 3200;
 

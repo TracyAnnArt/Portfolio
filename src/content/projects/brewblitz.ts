@@ -22,9 +22,11 @@ export const brewblitz: Project = {
       'Ordering coffee for pickup and replenishing beans at home are separate routines. How could one product make both easier without burying frequent actions in a complex menu?',
     approach:
       'Competitive research, a persona and journey map led to a unified Smart Dashboard, an Order Again shortcut, and one visual system across app, packaging and staff apparel.',
-    result:
-      'A high-fidelity interactive prototype with design goals for faster repeat orders. Usability testing of the ordering and subscription flows is the next step—no outcomes are claimed yet.',
+    delivered:
+      'Research, IA, wireframes, a high-fidelity interactive prototype and one brand system across app, packaging and staff apparel.',
+    next: 'Usability-test the reorder and subscription flows, measuring taps and task success for a repeat order.',
   },
+  challenge: 'Make a daily coffee run and a home bean subscription feel like one product.',
   sections: [
     {
       id: 'problem',
@@ -43,7 +45,7 @@ export const brewblitz: Project = {
           heading: 'Design goals',
           body: [
             'Make repeat pickup orders quick to find; connect in-store ordering, subscriptions, and rewards; and carry one clear visual system across the experience.',
-            'These are design goals for the prototype, not measured product outcomes.',
+            'Each goal maps to a validation metric at the end of this case study.',
           ],
           media: { image: { src: 'brewblitz/BrewBlitz_Goals_and_challenges.png', alt: 'BrewBlitz project goals and design challenges' } },
         },
@@ -52,7 +54,7 @@ export const brewblitz: Project = {
     {
       id: 'research',
       nav: 'Research',
-      title: 'Identifying the market gap',
+      title: 'Where subscriptions and cafés don’t meet',
       kicker: 'Discover',
       blocks: [
         {
@@ -72,9 +74,21 @@ export const brewblitz: Project = {
           ],
         },
         {
-          type: 'text',
-          body: [
-            'These insights informed my decision to prioritize a unified Smart Dashboard, ensuring home brewing and on-the-go habits were managed in one place.',
+          type: 'insight',
+          heading: 'What the research told me',
+          items: [
+            {
+              insight: 'Coffee subscriptions and café ordering live in separate products.',
+              implication: 'One Smart Dashboard manages home brewing and on-the-go habits in one place.',
+            },
+            {
+              insight: 'Frequent actions get buried in complex café menus.',
+              implication: 'An Order Again shortcut sits on the dashboard, at the very start of the flow.',
+            },
+            {
+              insight: 'People fit coffee into busy daily routines.',
+              implication: 'Navigation is cut to three core areas: pickup, subscriptions and rewards.',
+            },
           ],
         },
         {
@@ -99,6 +113,14 @@ export const brewblitz: Project = {
           image: { src: 'brewblitz/BrewBlitz Quick Order Flow.png', alt: 'BrewBlitz pickup quick-order user flow', caption: 'Quick Order · Global navigation · Order Again' },
         },
         {
+          type: 'decision',
+          id: 'decision-dashboard',
+          heading: 'One dashboard, not two destinations',
+          chose: 'A unified Smart Dashboard for pickup, subscriptions and rewards',
+          alternatives: ['Separate areas for café ordering and home subscriptions'],
+          why: 'The competitive review showed these services treated as unrelated destinations. Bringing them together means the daily routine and the home routine share one starting point.',
+        },
+        {
           type: 'split',
           heading: 'Navigation',
           body: [
@@ -111,9 +133,17 @@ export const brewblitz: Project = {
           reverse: true,
           heading: 'Optimizing the purchase path',
           body: [
-            'An Order Again shortcut on the dashboard puts a familiar pickup order closer to the start of the flow. The prototype communicates the intended shorter path; no checkout-time reduction is claimed without usability measurements.',
+            'An Order Again shortcut on the dashboard puts a familiar pickup order at the start of the flow, so a regular can repeat their usual drink straight from the home screen instead of browsing the menu again.',
           ],
           media: { video: { src: 'brewblitz/Video/Pickup_Order_Mockup_V2.mp4', label: 'The Order Again flow, from dashboard to confirmed pickup' } },
+        },
+        {
+          type: 'decision',
+          id: 'decision-order-again',
+          heading: 'Put the repeat order up front',
+          chose: 'An Order Again shortcut on the dashboard',
+          alternatives: ['Repeat orders reached by browsing the full menu'],
+          why: 'Regulars usually want what they had last time. Surfacing it first shortens the path for the most frequent task without hiding the full menu.',
         },
         {
           type: 'split',
@@ -144,6 +174,7 @@ export const brewblitz: Project = {
           type: 'gallery',
           heading: 'Low-fidelity wireframes',
           columns: 4,
+          collapsedAfter: 4,
           images: screens('BrewBlitz low-fidelity wireframe', [
             'brewblitz/lowfi/Log in Lowfi-1.svg',
             'brewblitz/lowfi/Sign Up Lowfi-2.svg',
@@ -163,6 +194,7 @@ export const brewblitz: Project = {
           type: 'gallery',
           heading: 'High-fidelity screens',
           columns: 4,
+          collapsedAfter: 4,
           images: screens('BrewBlitz high-fidelity design', [
             'brewblitz/highfid/LOADING SCREEN - THEME TAN- 0.svg',
             'brewblitz/highfid/Log in -1 .svg',
@@ -226,6 +258,14 @@ export const brewblitz: Project = {
             },
           ],
         },
+        {
+          type: 'decision',
+          id: 'decision-action-teal',
+          heading: 'A functional color for staff',
+          chose: 'High-contrast Action Teal on staff sleeves',
+          alternatives: ['Staff apparel in the core espresso and cream palette'],
+          why: 'The brand palette is calm by design. A single high-contrast accent makes staff easy to find for someone rushing in for a Quick Order, so the brand works for speed as well as mood.',
+        },
       ],
     },
     {
@@ -239,6 +279,16 @@ export const brewblitz: Project = {
           body: [
             'This project pushed me to think beyond a single interface and design for a brand that lives across app, packaging, and physical space. The central challenge was balancing an artisanal feel with the speed and simplicity expected in the Quick Order and Home Brew flows.',
             'Next, I would test the ordering and subscription flows with users, then refine the hierarchy and interaction details based on observed friction.',
+          ],
+        },
+        {
+          type: 'measure',
+          heading: 'How I’d validate it',
+          intro: 'The prototype is ready for testing. These are the signals I’d measure first:',
+          items: [
+            { metric: 'Taps to repeat a usual pickup order', why: 'Tests whether Order Again really shortens the most frequent task.' },
+            { metric: 'Unaided task success: start a bean subscription', why: 'Checks that Home Brew is findable from the three-area navigation.' },
+            { metric: 'First-click accuracy across pickup, subscriptions and rewards', why: 'Shows whether the three core areas read as distinct places.' },
           ],
         },
         {

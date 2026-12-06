@@ -22,9 +22,11 @@ export const ruinenlust: Project = {
       'For history enthusiasts, information about guided site visits, expert-led experiences, and reservations is hard to navigate across separate sources.',
     approach:
       'Competitor research, a persona, a journey map and a survey shaped one journey that combines discovery, practical trip details and reservation, with editorial storytelling for context.',
-    result:
+    delivered:
       'A website prototype covering Home, Expeditions, Archaeology, Events, Magazine and Shop, plus a brand identity applied to apparel, stationery and print.',
+    next: 'Usability-test the expedition, excavation and lecture booking flows for clarity of availability and trip details.',
   },
+  challenge: 'Guide history enthusiasts from “what’s out there?” to a reserved place on a hardhat tour.',
   sections: [
     {
       id: 'concept',
@@ -76,6 +78,14 @@ export const ruinenlust: Project = {
           media: { image: { src: 'RLE/logo_color_elements/Elements.svg', alt: 'RuinenLust Expeditions interface elements and status indicators' } },
         },
         {
+          type: 'decision',
+          id: 'decision-restraint',
+          heading: 'Atmosphere without clutter',
+          chose: 'Subtle shadows, minimal texture and restrained gradients',
+          alternatives: ['Heavy distressed textures that shout “urban exploration”'],
+          why: 'Mystery comes from the photography and the stories. A quiet interface lets them carry the mood while keeping booking details easy to read.',
+        },
+        {
           type: 'gallery',
           heading: 'Brand applications — apparel, stationery, magazine',
           columns: 2,
@@ -102,6 +112,24 @@ export const ruinenlust: Project = {
           ],
         },
         {
+          type: 'insight',
+          heading: 'What the research told me',
+          items: [
+            {
+              insight: 'Details about guided visits, expert-led experiences and reservations are spread across separate sources.',
+              implication: 'One journey combines discovery, practical trip details and reservation.',
+            },
+            {
+              insight: 'These trips are driven by curiosity about the history, not just logistics.',
+              implication: 'Editorial storytelling (magazine, events) gives each expedition its context.',
+            },
+            {
+              insight: 'Tours have restricted access and limited slots.',
+              implication: 'Status indicators and clear availability are built into the booking UI.',
+            },
+          ],
+        },
+        {
           type: 'gallery',
           columns: 3,
           images: [
@@ -118,7 +146,7 @@ export const ruinenlust: Project = {
     {
       id: 'wireframes',
       nav: 'Wireframes',
-      title: 'Low-fidelity wireframes',
+      title: 'Six areas, mapped in gray',
       kicker: 'Define',
       blocks: [
         {
@@ -134,6 +162,7 @@ export const ruinenlust: Project = {
           type: 'gallery',
           heading: 'Wireframe screens',
           columns: 4,
+          collapsedAfter: 4,
           images: screens('RuinenLust low-fidelity wireframe', [
             'RLE/lowfi/Home Page 1.svg',
             'RLE/lowfi/Expeditions - Upcoming.svg',
@@ -160,6 +189,14 @@ export const ruinenlust: Project = {
             'RuinenLust Expeditions invites users into a world of hidden histories and forgotten places. From securing access to off-limits ruins and booking expert-led tours, to uncovering editorial features and exclusive events, each screen is designed to spark curiosity.',
           ],
           video: { src: 'RLE/videos/Videos/Home Page Scroll Final.webm', label: 'Scrolling through the RuinenLust home page' },
+        },
+        {
+          type: 'decision',
+          id: 'decision-editorial',
+          heading: 'Booking and storytelling in one place',
+          chose: 'Expeditions, archaeology, events, magazine and shop under one brand and one navigation',
+          alternatives: ['A booking-only tool, with stories living elsewhere'],
+          why: 'The stories are why people book. Keeping editorial next to reservation means curiosity can turn into a booking without leaving the site.',
         },
         {
           type: 'split',
@@ -226,6 +263,7 @@ export const ruinenlust: Project = {
           type: 'gallery',
           heading: 'High-fidelity pages',
           columns: 3,
+          collapsedAfter: 3,
           images: screens('RuinenLust high-fidelity design', [
             'RLE/hifi/RLE Hifi/Home Pages/1.svg',
             'RLE/hifi/RLE Hifi/Expeditions/Expeditions - Open Expeditions.svg',
@@ -242,6 +280,29 @@ export const ruinenlust: Project = {
           type: 'image',
           wide: true,
           image: { src: 'RLE/logo_color_elements/Slide29.PNG', alt: 'RuinenLust final website interface presentation' },
+        },
+      ],
+    },
+    {
+      id: 'next-steps',
+      nav: 'Next steps',
+      title: 'What I’d test next',
+      kicker: 'Deliver',
+      blocks: [
+        {
+          type: 'text',
+          body: [
+            'RuinenLust taught me to design for two moods at once: the mystery that draws people in, and the clarity they need to commit to a date, a place and a price.',
+          ],
+        },
+        {
+          type: 'measure',
+          heading: 'How I’d validate it',
+          items: [
+            { metric: 'Booking completion for an expedition, an excavation and a lecture', why: 'Three flows, one pattern: does it hold up across all of them?' },
+            { metric: 'Time to find availability and trip details', why: 'Limited slots only work if people can see them quickly.' },
+            { metric: 'Clicks from a magazine story to a related expedition', why: 'Tests whether editorial content really leads into booking.' },
+          ],
         },
       ],
     },

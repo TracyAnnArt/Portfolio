@@ -22,9 +22,10 @@ export const friendlyFeathers: Project = {
       'Bird owners piece together care information, veterinary options, and community support across different sources.',
     approach:
       'Market research and a persona (Rachel) anchored an information architecture that joins four tools—vet finder, Birddex, adoption and community—into one product.',
-    result:
-      'A 96-screen high-fidelity prototype. The next step is testing whether people can move between booking a vet and browsing the Birddex without the app feeling disjointed.',
+    delivered: 'A 96-screen high-fidelity prototype spanning vet finding, adoption, community and the Birddex species database.',
+    next: 'Test whether people can move between booking a vet and browsing the Birddex without the app feeling disjointed.',
   },
+  challenge: 'Join vet finding, adoption, a species guide and community without building four apps in one.',
   sections: [
     {
       id: 'problem',
@@ -36,7 +37,7 @@ export const friendlyFeathers: Project = {
           type: 'split',
           body: [
             'I led Friendly Feathers from market research and persona development through information architecture, wireframing, and high-fidelity UI. The app concept brings practical tools—such as vet discovery and adoption—together with a species guide and community features.',
-            'The prototype illustrates this direction; it does not claim clinical verification or measured user outcomes.',
+            'It’s a design exploration: before launch, the species and care content would need review by avian professionals.',
           ],
           media: { image: { src: 'FriendlyFeathers/New Slides 3_2_2026/2.png', alt: 'Friendly Feathers research and project framing' } },
         },
@@ -45,14 +46,32 @@ export const friendlyFeathers: Project = {
     {
       id: 'research',
       nav: 'Research',
-      title: 'Identifying the market gap',
+      title: 'Where bird owners look for help',
       kicker: 'Discover',
       blocks: [
         {
           type: 'text',
           heading: 'Understanding the landscape',
           body: [
-            'I explored how bird owners navigate care, adoption, and community, then mapped the opportunity against existing platforms. Research and persona artifacts helped frame the product direction; the prototype represents an exploration, not a clinically verified care resource.',
+            'I explored how bird owners navigate care, adoption, and community, then mapped the opportunity against existing platforms. Research and persona artifacts, built around a bird owner named Rachel, framed the product direction.',
+          ],
+        },
+        {
+          type: 'insight',
+          heading: 'What the research told me',
+          items: [
+            {
+              insight: 'Owners piece together care information, vet options and community support across different sources.',
+              implication: 'One app, with one shared navigation, for all four tools.',
+            },
+            {
+              insight: 'Finding a vet who treats birds is a specific, high-stakes task.',
+              implication: 'A dedicated avian vet finder with services, availability and booking in the app.',
+            },
+            {
+              insight: 'Community is valuable, but a busy feed can bury practical help.',
+              implication: 'Social features are curated and purposeful, so they support care instead of competing with it.',
+            },
           ],
         },
         {
@@ -86,6 +105,14 @@ export const friendlyFeathers: Project = {
             'Friendly Feathers connects bird enthusiasts with features that enhance their experience, from finding avian vets to adopting feathered friends and joining a community of bird lovers.',
           ],
           video: { src: 'FriendlyFeathers/FriendlyFeathers.mp4', label: 'Friendly Feathers app walkthrough' },
+        },
+        {
+          type: 'decision',
+          id: 'decision-one-app',
+          heading: 'One product, four tools',
+          chose: 'A single information architecture joining vet finder, Birddex, adoption and community',
+          alternatives: ['Four stand-alone tools stitched together under one logo'],
+          why: 'Every feature had to answer a real need from the persona. Sharing one navigation and one visual language means a bird owner never feels they’ve switched apps.',
         },
         {
           type: 'split',
@@ -143,6 +170,7 @@ export const friendlyFeathers: Project = {
           type: 'gallery',
           heading: 'Low-fidelity wireframes',
           columns: 4,
+          collapsedAfter: 4,
           images: screens('Friendly Feathers low-fidelity wireframe', [
             'Low-fi/Home.svg',
             'Low-fi/Lowfi - Menu.svg',
@@ -158,6 +186,7 @@ export const friendlyFeathers: Project = {
           type: 'gallery',
           heading: 'High-fidelity screens',
           columns: 4,
+          collapsedAfter: 4,
           images: screens('Friendly Feathers high-fidelity design', [
             'Hi-fi/Feed.svg',
             'Hi-fi/Menu.svg',
@@ -198,6 +227,14 @@ export const friendlyFeathers: Project = {
             { src: 'FriendlyFeathers/New Slides 3_2_2026/6.png', alt: 'Friendly Feathers component and interaction examples' },
           ],
         },
+        {
+          type: 'decision',
+          id: 'decision-tone',
+          heading: 'Warmth, balanced with credibility',
+          chose: 'Soft, approachable visuals with structured typography and clean UI patterns',
+          alternatives: ['A purely playful pet-app look'],
+          why: 'People trust this app with their bird’s health. Warmth makes it feel safe and compassionate; structure makes it feel reliable.',
+        },
       ],
     },
     {
@@ -211,6 +248,15 @@ export const friendlyFeathers: Project = {
           body: [
             "With 96 screens spanning vet finding, adoption, community and a species database, the hardest part of Friendly Feathers wasn't any single screen—it was making four different tools feel like one product instead of four apps stitched together. I leaned on the persona and competitive research to keep decisions anchored: every feature had to answer a real need Rachel identified.",
             "Moving forward, I'd test the information architecture directly with users—specifically, whether they can move between booking a vet appointment and browsing the Birddex without the app feeling disjointed.",
+          ],
+        },
+        {
+          type: 'measure',
+          heading: 'How I’d validate it',
+          items: [
+            { metric: 'Task success moving from a vet booking to the Birddex', why: 'The core risk: does it feel like one app or four?' },
+            { metric: 'Tree test of the four-tool navigation', why: 'Checks people know where each tool lives before visual design gets involved.' },
+            { metric: 'Time to find an avian vet and book an appointment', why: 'The most urgent job the app has to do well.' },
           ],
         },
         {

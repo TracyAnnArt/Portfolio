@@ -25,7 +25,14 @@ export interface VideoRef {
 export type Block =
   | { type: 'text'; heading?: string; kicker?: string; body: string[] }
   | { type: 'image'; image: ImageRef; wide?: boolean }
-  | { type: 'gallery'; heading?: string; images: ImageRef[]; columns?: 1 | 2 | 3 | 4 }
+  | {
+      type: 'gallery';
+      heading?: string;
+      images: ImageRef[];
+      columns?: 1 | 2 | 3 | 4;
+      /** Show only the first N images until the reader expands the gallery. */
+      collapsedAfter?: number;
+    }
   | { type: 'video'; video: VideoRef; heading?: string; body?: string[] }
   | {
       type: 'split';
@@ -36,7 +43,16 @@ export type Block =
       reverse?: boolean;
     }
   | { type: 'list'; heading?: string; items: { title: string; body: string }[] }
-  | { type: 'compare'; heading?: string; before: ImageRef; after: ImageRef };
+  | { type: 'compare'; heading?: string; before: ImageRef; after: ImageRef }
+  /** Research insight → design implication pairs. */
+  | { type: 'insight'; heading?: string; items: { insight: string; implication: string }[] }
+  /**
+   * A design decision: what was chosen, the options it was weighed against and why.
+   * Only use alternatives and reasoning that are true to the project.
+   */
+  | { type: 'decision'; id: string; heading: string; chose: string; alternatives: string[]; why: string }
+  /** How the design would be validated: metrics and targets, never claimed results. */
+  | { type: 'measure'; heading?: string; intro?: string; items: { metric: string; why: string }[] };
 
 export interface Section {
   id: string;
@@ -59,14 +75,17 @@ export interface Project {
   intro: string;
   cover: ImageRef;
   hero: ImageRef;
-  /** Card / accent background colour. */
+  /** Card / accent background color. */
   accent: string;
   role: string;
   tools: string;
   focus: string;
   /** Honest deliverables line (no unmeasured outcome claims). */
   deliverables: string;
-  tldr: { problem: string; approach: string; result: string };
+  /** `delivered` is what was made; `next` is the validation plan. No unmeasured outcomes. */
+  tldr: { problem: string; approach: string; delivered: string; next: string };
+  /** One-line challenge shown in the home page work index. */
+  challenge: string;
   sections: Section[];
   /** Label for the card CTA. */
   cta?: string;
@@ -87,14 +106,22 @@ export interface Profile {
   portrait: ImageRef;
   eyebrow: string;
   headline: string;
+  /** What painting taught → how it shows up in product work. */
+  translations: { art: string; product: string; body: string }[];
+  /** Kaleidoscope / studio artwork shown on Home and About. */
+  studio: { video: VideoRef; title: string; body: string; caption: string };
+  /** What Tracy is focused on now (About page). */
+  now: string[];
   intro: string;
   bio: string[];
   process: { title: string; body: string }[];
-  capabilities: string[];
+  capabilities: { core: string[]; also: string[] };
   tools: string[];
   education: { years: string; degree: string; school: string; place: string }[];
   certifications: { title: string; issuer?: string; url?: string }[];
   experience: { years: string; title: string; org: string; body?: string }[];
   testimonials: { quote: string; name: string; title: string }[];
   socials: { label: string; url: string; handle: string }[];
+  /** Short line under the contact headline. */
+  contactNote: string;
 }

@@ -2,7 +2,9 @@ import { profile } from '../content/profile';
 import { KineticText } from '../components/KineticText';
 import { Picture } from '../components/Picture';
 import { Reveal } from '../components/Reveal';
+import { Studio } from '../components/Studio';
 import { useMeta } from '../hooks/useMeta';
+import { trackResumeOpen } from '../lib/analytics';
 import styles from './About.module.css';
 
 export default function About() {
@@ -19,9 +21,9 @@ export default function About() {
             </Reveal>
           ))}
           <Reveal delay={0.5} className={styles.ctas}>
-            <a className="btn btn-primary" href={profile.resumeUrl} target="_blank" rel="noreferrer">
+            <a className="btn btn-primary" href={profile.resumeUrl} target="_blank" rel="noreferrer" onClick={() => trackResumeOpen('about')}>
               View resume
-              <span className="visually-hidden"> (opens in a new tab)</span>
+              <span className="visually-hidden"> (PDF, opens in a new tab)</span>
             </a>
             <a className="btn btn-ghost" href={`mailto:${profile.email}`}>
               Email Tracy
@@ -32,6 +34,39 @@ export default function About() {
           <Picture image={profile.aboutPhoto} fit="cover" ratio="4 / 5" sizes="(min-width: 56rem) 35vw, 90vw" priority />
         </Reveal>
       </header>
+
+      <section className={`${styles.section} container`} aria-labelledby="canvas-title">
+        <Reveal>
+          <h2 id="canvas-title" className={styles.h2}>From canvas to product</h2>
+          <p className={styles.sectionLead}>What painting taught me, and where it shows up in my design work.</p>
+        </Reveal>
+        <ol className={styles.translations}>
+          {profile.translations.map((t, i) => (
+            <Reveal as="li" key={t.art} delay={i * 0.08}>
+              <p className={styles.pair}>
+                <span className={styles.art}>{t.art}</span>
+                <span className={styles.arrow} aria-hidden="true">→</span>
+                <span className="visually-hidden"> becomes </span>
+                <span className={styles.product}>{t.product}</span>
+              </p>
+              <p className={styles.muted}>{t.body}</p>
+            </Reveal>
+          ))}
+        </ol>
+      </section>
+
+      <Studio eyebrow="Studio practice" />
+
+      <section className={`${styles.section} container`} aria-labelledby="now-title">
+        <Reveal className={styles.now}>
+          <h2 id="now-title" className={styles.h2}>Now</h2>
+          <ul>
+            {(profile.availability ? [profile.availability, ...profile.now] : profile.now).map((n) => (
+              <li key={n}>{n}</li>
+            ))}
+          </ul>
+        </Reveal>
+      </section>
 
       <section className={`${styles.section} container`} aria-labelledby="how-title">
         <Reveal>
@@ -51,14 +86,22 @@ export default function About() {
       <section className={`${styles.section} ${styles.twoCol} container`} aria-label="Skills and tools">
         <Reveal>
           <h2 className={styles.h2}>Capabilities</h2>
+          <h3 className={styles.chipGroup}>Core strengths</h3>
+          <ul className={`${styles.chips} ${styles.core}`}>
+            {profile.capabilities.core.map((c) => (
+              <li key={c}>{c}</li>
+            ))}
+          </ul>
+          <h3 className={styles.chipGroup}>Also</h3>
           <ul className={styles.chips}>
-            {profile.capabilities.map((c) => (
+            {profile.capabilities.also.map((c) => (
               <li key={c}>{c}</li>
             ))}
           </ul>
         </Reveal>
         <Reveal delay={0.1}>
           <h2 className={styles.h2}>Tools</h2>
+          <h3 className={styles.chipGroup}>Daily</h3>
           <ul className={styles.chips}>
             {profile.tools.map((t) => (
               <li key={t}>{t}</li>

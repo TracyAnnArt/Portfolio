@@ -11,7 +11,6 @@
   display: inline-flex;
   align-items: center;
   gap: 0.6rem;
-  justify-self: start;
   padding: 0.45rem 0.9rem;
   border: 1px solid var(--line);
   border-radius: 999px;
@@ -42,6 +41,7 @@
 }
 
 .name {
+  justify-content: center;
   font-size: clamp(3.2rem, 1rem + 10.5vw, 11.5rem);
   font-weight: 500;
   line-height: 0.92;
@@ -53,12 +53,11 @@
   display: grid;
   gap: var(--space-s);
   justify-items: center;
-  max-width: 44rem;
-  margin-inline: auto;
   text-align: center;
 }
 
 .headline {
+  max-width: 44rem;
   font-size: var(--step-3);
   font-weight: 400;
   line-height: 1.12;

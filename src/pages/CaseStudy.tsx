@@ -1,7 +1,7 @@
-import { useMemo } from 'react';
+import { useMemo, type MouseEvent } from 'react';
 import { Link, Navigate, useParams } from 'react-router';
 import { motion, useReducedMotion, useScroll, useSpring } from 'motion/react';
-import { getProject, nextProject } from '../content/projects';
+import { getProject, keyDecisions, nextProject, readingTime } from '../content/projects';
 import { BlockView } from '../components/blocks/Blocks';
 import { KineticText } from '../components/KineticText';
 import { LightboxProvider } from '../components/Lightbox';
@@ -25,6 +25,14 @@ export default function CaseStudy() {
 
   if (!project) return <Navigate to="/not-found" replace />;
   const next = nextProject(project.slug);
+  const decisions = keyDecisions(project).slice(0, 3);
+  const jump = (e: MouseEvent, id: string) => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    e.preventDefault();
+    scrollToTarget(lenis, el);
+    history.replaceState(null, '', `#${id}`);
+  };
 
   const meta = [
     { label: 'Role', value: project.role },
@@ -35,13 +43,16 @@ export default function CaseStudy() {
 
   return (
     <LightboxProvider>
+      <div className={styles.page} style={{ ['--project-accent' as string]: project.accent }}>
       <motion.div className={styles.progress} style={{ scaleX: progress }} aria-hidden="true" />
 
       <header className={`${styles.hero} container`}>
         <Link to={{ pathname: '/', hash: '#work' }} className={styles.back}>
           <span aria-hidden="true">←</span> All work
         </Link>
-        <p className="eyebrow">{project.tags.join(' · ')}</p>
+        <p className="eyebrow">
+          {project.tags.join(' · ')} <span className={styles.readTime}>· {readingTime(project)} min read</span>
+        </p>
         <KineticText text={project.title} className={styles.title} delay={0.1} />
         <motion.p
           className={styles.intro}
@@ -64,6 +75,26 @@ export default function CaseStudy() {
             </div>
           ))}
         </motion.dl>
+        {decisions.length > 0 && (
+          <motion.nav
+            className={styles.decisions}
+            aria-label="Key decisions"
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.65, duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
+          >
+            <p className={styles.decisionsTitle}>Key decisions</p>
+            <ol>
+              {decisions.map((d) => (
+                <li key={d.id}>
+                  <a href={`#${d.id}`} onClick={(e) => jump(e, d.id)}>
+                    {d.heading}
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </motion.nav>
+        )}
       </header>
 
       <motion.div
@@ -81,7 +112,8 @@ export default function CaseStudy() {
         {[
           { k: 'Problem', v: project.tldr.problem },
           { k: 'Approach', v: project.tldr.approach },
-          { k: 'Result', v: project.tldr.result },
+          { k: 'Delivered', v: project.tldr.delivered },
+          { k: 'Next', v: project.tldr.next },
         ].map((item, i) => (
           <Reveal key={item.k} delay={i * 0.08} className={styles.tldrItem}>
             <p className="eyebrow">{item.k}</p>
@@ -99,13 +131,7 @@ export default function CaseStudy() {
                 <a
                   href={`#${s.id}`}
                   aria-current={active === s.id ? 'true' : undefined}
-                  onClick={(e) => {
-                    const el = document.getElementById(s.id);
-                    if (!el) return;
-                    e.preventDefault();
-                    scrollToTarget(lenis, el);
-                    history.replaceState(null, '', `#${s.id}`);
-                  }}
+                  onClick={(e) => jump(e, s.id)}
                 >
                   <span className={styles.tocNo}>{String(i + 1).padStart(2, '0')}</span>
                   {s.nav}
@@ -144,6 +170,7 @@ export default function CaseStudy() {
           </div>
         </Link>
       </section>
+      </div>
     </LightboxProvider>
   );
 }

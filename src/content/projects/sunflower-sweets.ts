@@ -15,14 +15,16 @@ export const sunflowerSweets: Project = {
   role: 'Brand designer',
   tools: 'Adobe Illustrator, Photoshop',
   focus: 'Logo, voice, visual identity',
-  deliverables: 'Audience and voice, logo development, colour and type system, brand applications',
+  deliverables: 'Audience and voice, logo development, color and type system, brand applications',
   cta: 'Read brand story',
   tldr: {
     problem: 'Create a bakery brand that feels warm, positive, and playfully charming—turning everyday sweets into moments of joy.',
     approach:
       'Defined the audience and voice first, then developed the mark from a hand-drawn sunflower into a looping, mirrored symbol supported by a vibrant palette.',
-    result: 'A complete identity with usage guidance for colour and logo, plus packaging, collateral and a future mobile app concept.',
+    delivered: 'A complete identity with usage guidance for color and logo, plus packaging, collateral and a future mobile app concept.',
+    next: 'Extend the system into the mobile app concept and check every approved color pairing for on-screen contrast.',
   },
+  challenge: 'Build a brand system that feels like walking into the bakery: warm, joyful, a little playful.',
   sections: [
     {
       id: 'overview',
@@ -30,6 +32,13 @@ export const sunflowerSweets: Project = {
       title: 'Warm, positive, playfully charming',
       kicker: 'Overview',
       blocks: [
+        {
+          type: 'text',
+          heading: 'Why a product designer shows a brand',
+          body: [
+            'A brand is a design system with feelings. Sunflower Sweets is where I practice the same thinking I bring to UI libraries: tokens (color and type), rules (do and don’t usage) and applications at every scale, from a sticker to a storefront.',
+          ],
+        },
         {
           type: 'gallery',
           columns: 2,
@@ -43,7 +52,7 @@ export const sunflowerSweets: Project = {
     {
       id: 'audience',
       nav: 'Audience & voice',
-      title: 'Audience & voice',
+      title: 'Who it’s for, and how it speaks',
       kicker: 'Discover',
       blocks: [
         {
@@ -71,7 +80,7 @@ export const sunflowerSweets: Project = {
         {
           type: 'text',
           body: [
-            'The visual identity expresses Sunflower Sweets’ core values through colour, typography, imagery and symbolism. The logo had to reflect the warm, inviting atmosphere of the bakery.',
+            'The visual identity expresses Sunflower Sweets’ core values through color, typography, imagery and symbolism. The logo had to reflect the warm, inviting atmosphere of the bakery.',
           ],
         },
         {
@@ -98,6 +107,14 @@ export const sunflowerSweets: Project = {
           ],
         },
         {
+          type: 'decision',
+          id: 'decision-loop',
+          heading: 'A loop, not a single flower',
+          chose: 'Mirrored sunflowers rotated into an open circle around the name',
+          alternatives: ['The original sunflower beside the wordmark', 'A mirrored pair side by side'],
+          why: 'The single flower felt static. Rotating the pair into a loop made the mark dynamic and gave it a sense of something joyful and ongoing.',
+        },
+        {
           type: 'gallery',
           columns: 2,
           images: [
@@ -109,21 +126,21 @@ export const sunflowerSweets: Project = {
     },
     {
       id: 'color',
-      nav: 'Colour system',
-      title: 'How to use the colour palette',
+      nav: 'Color system',
+      title: 'How to use the color palette',
       kicker: 'Identity',
       blocks: [
         {
           type: 'text',
           body: [
-            'The vibrant palette represents the warmth and joy of walking into the bakery, taking the first bite of a pastry or the first sip of coffee or tea. The guidelines show how to use the colours effectively—and which combinations to avoid.',
+            'The vibrant palette represents the warmth and joy of walking into the bakery, taking the first bite of a pastry or the first sip of coffee or tea. The guidelines show how to use the colors effectively—and which combinations to avoid.',
           ],
         },
         {
           type: 'compare',
           heading: 'Do / don’t',
-          before: { src: 'Sunflower_sweets/Sunflower Sweets Colors_NO_.png', alt: 'Colour combinations to avoid in the Sunflower Sweets identity' },
-          after: { src: 'Sunflower_sweets/Sunflower Sweets Colors _YES_.png', alt: 'Recommended Sunflower Sweets colour combinations' },
+          before: { src: 'Sunflower_sweets/Sunflower Sweets Colors_NO_.png', alt: 'Color combinations to avoid in the Sunflower Sweets identity' },
+          after: { src: 'Sunflower_sweets/Sunflower Sweets Colors _YES_.png', alt: 'Recommended Sunflower Sweets color combinations' },
         },
         {
           type: 'gallery',
@@ -154,6 +171,15 @@ export const sunflowerSweets: Project = {
             { src: 'Sunflower_sweets/Slide16.PNG', alt: 'Sunflower Sweets brand application mockups' },
             { src: 'Sunflower_sweets/Slide17.PNG', alt: 'Sunflower Sweets branded packaging and collateral' },
             { src: 'Sunflower_sweets/Slide18.PNG', alt: 'Sunflower Sweets future digital product concept' },
+          ],
+        },
+        {
+          type: 'measure',
+          heading: 'How I’d check the system holds up',
+          items: [
+            { metric: 'Logo legibility at small sizes (favicon, app icon, stickers)', why: 'The looping mark has fine detail, and it has to survive scale.' },
+            { metric: 'Contrast of every approved color pairing', why: 'The do/don’t guide should guarantee readable text in print and on screen.' },
+            { metric: 'Recognition of the mark without the wordmark', why: 'Shows whether the sunflower loop can stand on its own.' },
           ],
         },
       ],

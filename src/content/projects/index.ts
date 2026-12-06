@@ -14,6 +14,45 @@ export const nextProject = (slug: string) => {
   return projects[(i + 1) % projects.length];
 };
 
+/** Every string of prose in a project, used for the reading-time estimate. */
+const projectText = (p: Project): string[] => [
+  p.intro,
+  ...Object.values(p.tldr),
+  ...p.sections.flatMap((s) => [
+    s.title,
+    ...s.blocks.flatMap((b): string[] => {
+      switch (b.type) {
+        case 'text':
+        case 'split':
+          return [b.heading ?? '', ...b.body];
+        case 'video':
+          return [b.heading ?? '', ...(b.body ?? [])];
+        case 'list':
+          return b.items.flatMap((i) => [i.title, i.body]);
+        case 'insight':
+          return b.items.flatMap((i) => [i.insight, i.implication]);
+        case 'decision':
+          return [b.heading, b.chose, ...b.alternatives, b.why];
+        case 'measure':
+          return [b.intro ?? '', ...b.items.flatMap((i) => [i.metric, i.why])];
+        default:
+          return [];
+      }
+    }),
+  ]),
+];
+
+/** Minutes to read, at about 220 words per minute plus a little time per image. */
+export const readingTime = (p: Project) => {
+  const words = projectText(p).join(' ').split(/\s+/).filter(Boolean).length;
+  const images = p.sections.flatMap((s) => s.blocks).filter((b) => b.type !== 'text').length;
+  return Math.max(1, Math.round(words / 220 + images * 0.15));
+};
+
+/** The decision blocks of a project, in order, for the "Key decisions" strip. */
+export const keyDecisions = (p: Project) =>
+  p.sections.flatMap((s) => s.blocks).flatMap((b) => (b.type === 'decision' ? [{ id: b.id, heading: b.heading }] : []));
+
 export const filters: { id: 'all' | Category; label: string }[] = [
   { id: 'all', label: 'All' },
   { id: 'apps', label: 'Apps' },

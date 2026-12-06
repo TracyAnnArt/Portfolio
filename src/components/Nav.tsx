@@ -5,6 +5,7 @@ import { profile } from '../content/profile';
 import { getMedia, publicUrl } from '../lib/media';
 import { useLenis } from '../lib/lenis';
 import { ThemeToggle } from './ThemeToggle';
+import { trackResumeOpen } from '../lib/analytics';
 import styles from './Nav.module.css';
 
 const linkedin = profile.socials.find((s) => s.label === 'LinkedIn')!;
@@ -42,7 +43,7 @@ export function Nav() {
       <li><NavLink to="/" end>Home</NavLink></li>
       <li><Link to={{ pathname: '/', hash: '#work' }}>Works</Link></li>
       <li><NavLink to="/about">About</NavLink></li>
-      <li><a href={profile.resumeUrl} target="_blank" rel="noreferrer">Resume<span className="visually-hidden"> (opens in a new tab)</span></a></li>
+      <li><a href={profile.resumeUrl} target="_blank" rel="noreferrer" onClick={() => trackResumeOpen('nav')}>Resume<span className="visually-hidden"> (PDF, opens in a new tab)</span></a></li>
       <li><a href={linkedin.url} target="_blank" rel="noreferrer">LinkedIn<span className="visually-hidden"> (opens in a new tab)</span></a></li>
       <li><Link to={{ pathname: location.pathname, hash: '#contact' }} className={styles.contact}>Contact</Link></li>
     </>

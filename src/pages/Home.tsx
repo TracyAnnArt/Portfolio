@@ -21,53 +21,57 @@ export default function Home() {
   return (
     <>
       <section className={`${styles.hero} container`} aria-labelledby="hero-name">
-        <motion.div
-          className={styles.badge}
-          initial={{ opacity: 0, y: 10 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.1, duration: 0.6 }}
-        >
-          <span className={styles.pulse} aria-hidden="true" />
-          {profile.availability || `${profile.role} · ${profile.location}`}
-        </motion.div>
-        <div id="hero-name">
-          <KineticText text={profile.name} className={styles.name} delay={0.15} />
+        <div className={styles.heroCopy}>
+          {profile.availability && (
+            <motion.div
+              className={styles.badge}
+              initial={{ opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.1, duration: 0.6 }}
+            >
+              <span className={styles.pulse} aria-hidden="true" />
+              {profile.availability}
+            </motion.div>
+          )}
+          <div id="hero-name">
+            <KineticText text={profile.name} className={styles.name} delay={0.15} />
+          </div>
         </div>
         <ProjectWheel projects={projects} />
-          <div className={styles.heroCopy}>
-            <motion.p className="eyebrow" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.6 }}>
-              {profile.eyebrow}
-            </motion.p>
-            <motion.h2
-              className={styles.headline}
-              initial={{ opacity: 0, y: 24 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.7, duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
-            >
-              {profile.headline}
-            </motion.h2>
-            <motion.p
-              className={styles.intro}
-              initial={{ opacity: 0, y: 24 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.85, duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
-            >
-              {profile.intro}
-            </motion.p>
-            <motion.div
-              className={styles.ctas}
-              initial={{ opacity: 0, y: 24 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 1, duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
-            >
-              <Link to={{ hash: '#work' }} className="btn btn-primary">
-                Explore selected work
-              </Link>
-              <Link to={{ hash: '#contact' }} className="btn btn-ghost">
-                Get in touch
-              </Link>
-            </motion.div>
-          </div>
+        <div className={styles.heroCopy}>
+          <motion.p className="eyebrow" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.6 }}>
+            {profile.eyebrow}
+          </motion.p>
+          <motion.h2
+            className={styles.headline}
+            initial={{ opacity: 0, y: 24 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.7, duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
+          >
+            {profile.headline}
+          </motion.h2>
+          <motion.p
+            className={styles.intro}
+            initial={{ opacity: 0, y: 24 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.85, duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
+          >
+            {profile.intro}
+          </motion.p>
+          <motion.div
+            className={styles.ctas}
+            initial={{ opacity: 0, y: 24 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 1, duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
+          >
+            <Link to={{ hash: '#work' }} className="btn btn-primary">
+              Explore selected work
+            </Link>
+            <Link to={{ hash: '#contact' }} className="btn btn-ghost">
+              Get in touch
+            </Link>
+          </motion.div>
+        </div>
       </section>
 
       <section id="work" className={`${styles.work} container`} aria-labelledby="work-title">
@@ -110,7 +114,7 @@ export default function Home() {
         </motion.div>
       </section>
 
-      <Marquee items={[...profile.capabilities, ...profile.tools]} label="Capabilities and tools" />
+      <Marquee items={[...profile.capabilities.core, ...profile.capabilities.also, ...profile.tools]} label="Capabilities and tools" />
 
       <Reveal as="figure" className={`${styles.portrait} container`}>
         <Picture image={profile.portrait} sizes="(min-width: 56rem) 40rem, 90vw" />

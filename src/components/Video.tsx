@@ -7,10 +7,12 @@ interface Props {
   src: string;
   label: string;
   className?: string;
+  /** Optional class for an inner frame around just the <video> (for masks/crops that must not clip the button). */
+  frameClassName?: string;
 }
 
 /** Muted looping video that only plays while on screen. Respects reduced motion. */
-export function Video({ src, label, className }: Props) {
+export function Video({ src, label, className, frameClassName }: Props) {
   const entry = getMedia(src);
   const ref = useRef<HTMLVideoElement>(null);
   const reduced = useReducedMotion();
@@ -39,22 +41,26 @@ export function Video({ src, label, className }: Props) {
   // Without a poster, "#t=0.1" makes browsers show the first frame.
   const url = publicUrl(entry.file) + (entry.poster ? '' : '#t=0.1');
 
+  const player = (
+    <video
+      ref={ref}
+      className={styles.video}
+      muted
+      loop
+      playsInline
+      preload={entry.poster ? 'none' : 'metadata'}
+      poster={entry.poster ? publicUrl(entry.poster) : undefined}
+      aria-label={label}
+      width={entry.w}
+      height={entry.h}
+    >
+      <source src={url} type={entry.mime ?? 'video/mp4'} />
+    </video>
+  );
+
   return (
     <div className={`${styles.wrap} ${className ?? ''}`}>
-      <video
-        ref={ref}
-        className={styles.video}
-        muted
-        loop
-        playsInline
-        preload={entry.poster ? 'none' : 'metadata'}
-        poster={entry.poster ? publicUrl(entry.poster) : undefined}
-        aria-label={label}
-        width={entry.w}
-        height={entry.h}
-      >
-        <source src={url} type={entry.mime ?? 'video/mp4'} />
-      </video>
+      {frameClassName ? <div className={frameClassName}>{player}</div> : player}
       <button
           type="button"
           className={styles.toggle}

@@ -168,3 +168,122 @@
     gap: 0.25rem;
   }
 }
+
+/* ---------- canvas to product ---------- */
+.sectionLead {
+  max-width: 52ch;
+  margin-top: calc(var(--space-s) * -0.5);
+  margin-bottom: var(--space-m);
+  color: var(--muted);
+  font-size: var(--step-1);
+}
+
+.translations {
+  display: grid;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+.translations li {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  align-items: baseline;
+  gap: var(--space-m);
+  padding-block: var(--space-m);
+  border-bottom: 1px solid var(--line);
+}
+.pair {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 1rem;
+  font-family: var(--font-display);
+  font-size: var(--step-3);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+.art {
+  font-style: italic;
+  font-variation-settings: 'SOFT' 100, 'WONK' 1;
+  color: var(--muted);
+}
+.arrow {
+  color: var(--olive);
+  transition: transform 0.4s var(--ease-out);
+}
+.translations li:hover .arrow {
+  transform: translateX(0.4rem);
+}
+.product {
+  position: relative;
+}
+.product::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -0.2em;
+  height: 0.25em;
+  background: var(--olive);
+  -webkit-mask: var(--brush-mask) center / 100% 100% no-repeat;
+  mask: var(--brush-mask) center / 100% 100% no-repeat;
+}
+
+/* ---------- now ---------- */
+.now {
+  display: grid;
+  grid-template-columns: minmax(0, 0.5fr) minmax(0, 1.5fr);
+  gap: var(--space-m);
+  padding: var(--space-l) var(--space-m);
+  border-radius: var(--radius-l);
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+.now ul {
+  display: grid;
+  gap: var(--space-s);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.now li {
+  position: relative;
+  padding-left: 1.6rem;
+  font-size: var(--step-1);
+}
+.now li::before {
+  content: '';
+  position: absolute;
+  top: 0.55em;
+  left: 0;
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  background: var(--olive);
+}
+
+/* ---------- grouped chips ---------- */
+.chipGroup {
+  margin: var(--space-s) 0 0.6rem;
+  font-family: var(--font-body);
+  font-size: var(--step--1);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.core li {
+  border-color: transparent;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 700;
+}
+
+@media (max-width: 48rem) {
+  .translations li,
+  .now {
+    grid-template-columns: 1fr;
+  }
+}
