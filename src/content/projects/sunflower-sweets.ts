@@ -16,7 +16,6 @@ export const sunflowerSweets: Project = {
   tools: 'Adobe Illustrator, Photoshop',
   focus: 'Logo, voice, visual identity',
   deliverables: 'Audience and voice, logo development, color and type system, brand applications',
-  cta: 'Read brand story',
   tldr: {
     problem: 'Create a bakery brand that feels warm, positive, and playfully charming—turning everyday sweets into moments of joy.',
     approach:

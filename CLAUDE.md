@@ -101,6 +101,8 @@ legacy/                    old static site (reference only, not deployed)
 - Per-project tint: `--project-tint` (the project's `accent` mixed with olive) colors the progress bar and card top borders. It's decorative only, never used for text.
 - Sticky "On this page" table of contents with active-section highlighting (it becomes chips on small screens).
 - Content blocks: `text`, `image`, `gallery` (optional `collapsedAfter` shows N screens and a "View all" toggle; the lightbox still gets the full set), `video`, `split`, `list`, `compare`, plus:
+  - `usability`: results of sessions that were actually run (task success, time on task, SUS, found → changed). Never sample data.
+  - `prototype`: click-to-load Figma embed.
   - `insight`: research finding → design implication cards.
   - `decision`: a decision card (chose / over / why) with an `id` that the Key decisions strip links to. Alternatives and reasoning must be true to the project; frame them as trade-offs, never as invented experiments.
   - `measure`: "How I'd validate it", meaning metrics and why they matter. Never state targets as achieved results.
@@ -176,7 +178,7 @@ Tracy lists WCAG and inclusive design as skills, so the portfolio itself must me
 - **2.4.1 Bypass blocks:** keep the "Skip to content" link (`.skip-link` → `#main`).
 - **2.4.2 Page titled:** every page calls `useMeta(title, description)`; the static route pages also get unique titles at build time.
 - **2.4.3 Focus order:** it must follow the visual order. Focus moves into dialogs when they open and returns when they close.
-- **2.4.4 Link purpose:** link text must make sense on its own ("Read case study" sits inside a card link named by its contents). Icon-only controls need an `aria-label`.
+- **2.4.4 Link purpose:** link text must make sense on its own ("View project" sits inside a card link named by its contents). Icon-only controls need an `aria-label`.
 - **2.4.6 Headings and labels:** headings and labels must describe their content.
 - **2.4.7 Focus visible / 2.4.11 Focus not obscured:** never remove focus outlines; the global `:focus-visible` style is required. The fixed nav hides on scroll down, and in-page anchors use `scroll-margin-top` and an offset of about 80px so focused targets aren't hidden under it.
 - **2.5.3 Label in name:** an accessible name must contain the visible label text.

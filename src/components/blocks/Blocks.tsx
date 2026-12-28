@@ -1,10 +1,11 @@
-import { useId, useState } from 'react';
+import { useEffect, useId, useRef, useState } from 'react';
 import type { Block, ImageRef } from '../../content/types';
 import { Picture } from '../Picture';
 import { Video } from '../Video';
 import { Compare } from '../Compare';
 import { Reveal } from '../Reveal';
 import { useLightbox } from '../Lightbox';
+import { Usability } from './Usability';
 import styles from './Blocks.module.css';
 
 function Zoomable({ images, index, sizes, className }: { images: ImageRef[]; index: number; sizes: string; className?: string }) {
@@ -55,6 +56,40 @@ function Gallery({ block }: { block: Extract<Block, { type: 'gallery' }> }) {
           <span aria-hidden="true" className={styles.moreIcon}>{expanded ? '−' : '+'}</span>
         </button>
       )}
+    </Reveal>
+  );
+}
+
+function Prototype({ block }: { block: Extract<Block, { type: 'prototype' }> }) {
+  const [loaded, setLoaded] = useState(false);
+  const frame = useRef<HTMLIFrameElement>(null);
+  // The load button unmounts, so hand keyboard focus to the prototype.
+  useEffect(() => {
+    if (loaded) frame.current?.focus();
+  }, [loaded]);
+  const embed = new URL(block.url);
+  embed.hostname = 'embed.figma.com';
+  embed.searchParams.set('embed-host', 'share');
+  return (
+    <Reveal className={styles.stack}>
+      {block.heading && <h3>{block.heading}</h3>}
+      <div className={styles.prototype}>
+        {loaded ? (
+          <iframe ref={frame} src={embed.href} title={block.title} allowFullScreen />
+        ) : (
+          <>
+            {block.poster && <Picture image={block.poster} fit="cover" sizes="(min-width: 64rem) 60vw, 90vw" />}
+            <button type="button" className="btn btn-primary" onClick={() => setLoaded(true)}>
+              Load interactive prototype
+            </button>
+          </>
+        )}
+      </div>
+      <p>
+        <a href={block.url} target="_blank" rel="noreferrer">
+          Open in Figma<span className="visually-hidden"> (opens in a new tab)</span>
+        </a>
+      </p>
     </Reveal>
   );
 }
@@ -163,6 +198,10 @@ export function BlockView({ block }: { block: Block }) {
           </article>
         </Reveal>
       );
+    case 'usability':
+      return <Usability block={block} />;
+    case 'prototype':
+      return <Prototype block={block} />;
     case 'measure':
       return (
         <Reveal className={styles.measure}>

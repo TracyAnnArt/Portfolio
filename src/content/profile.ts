@@ -10,8 +10,8 @@ export const profile: Profile = {
   // Hosted PDF in public/resume/. Replace the file (same name) to update the resume everywhere.
   resumeUrl: `${import.meta.env.BASE_URL}resume/Tracy-Ann-Jacot-Resume.pdf`,
   photo: { src: 'IMG_8071.JPG', alt: 'Portrait of Tracy Ann Jacot' },
-  aboutPhoto: { src: 'IMG_8068.JPG', alt: 'Tracy Ann Jacot in a black blazer and brown shirt on a city street at dusk' },
-  portrait: { src: 'IMG_8067.JPG', alt: 'Tracy Ann Jacot in a black blazer on a lamp-lit city street at night' },
+  aboutPhoto: { src: 'IMG_8067.JPG', alt: 'Tracy Ann Jacot in a black blazer on a lamp-lit city street at night' },
+  portrait: { src: 'IMG_8068.JPG', alt: 'Tracy Ann Jacot in a black blazer and brown shirt on a city street at dusk' },
   eyebrow: 'Product design · UX · Visual storytelling',
   headline: 'Making complex experiences feel clear, useful, and human.',
   intro:
@@ -27,7 +27,7 @@ export const profile: Profile = {
     { title: 'Visual system', body: 'Brand identity, components and inclusive, WCAG-minded UI.' },
   ],
   capabilities: {
-    core: ['UX research', 'Interaction design', 'Prototyping', 'Visual systems', 'Inclusive & accessible design (WCAG 2.2)'],
+    core: ['UX research', 'Interaction design', 'Prototyping', 'Visual systems', 'Inclusive & accessible design (WCAG)'],
     also: ['Product thinking', 'Information architecture', 'User flows', 'Wireframing', 'Brand identity', 'Emotional design'],
   },
   translations: [
@@ -48,10 +48,10 @@ export const profile: Profile = {
     },
   ],
   studio: {
-    video: { src: 'Tracy Ann Jacot - Laser Kalidescope.mp4', label: 'Laserscope, an animated artwork by Tracy Ann Jacot, created at the Afterimage show at Figma: mirrored laser light shifting in color' },
-    title: 'Before pixels, paint.',
-    body: 'I still make art. Laserscope is an animated piece I created at the Afterimage show at Figma: symmetry, rhythm and color, the same things I look for when I design an interface. The studio is where I practice seeing.',
-    caption: 'Laserscope · animated piece, created at the Afterimage show at Figma',
+    video: { src: 'Tracy Ann Jacot - Laser Kalidescope.mp4', label: 'Laserscope, an animated artwork by Tracy Ann Jacot, exhibited in the Figma Afterimage Show at Art Tech House in NYC: mirrored laser light shifting in color' },
+    title: 'Figma Afterimage',
+    body: 'In October 2026, I was a featured artist in the Figma Afterimage Show at Art Tech House in NYC. I exhibited Laserscope, an animated piece that explores symmetry, rhythm and color in motion, the same things I consider when designing how an interface looks and moves.',
+    caption: 'Laserscope · animated piece, exhibited in the Figma Afterimage Show at Art Tech House in NYC',
   },
   now: [
     'Studying for an M.S. in Digital Design at NJIT (expected 2027).',
@@ -84,6 +84,14 @@ export const profile: Profile = {
   experience: [],
   // Add real quotes here to show the testimonials section. Never use placeholders.
   testimonials: [],
+  events: [
+    { title: 'Figma Afterimage Show', detail: 'Featured artist · Art Tech House, NYC · October 2026' },
+    { title: 'Figma Make Class', detail: 'Figma · October 2026' },
+    {
+      title: 'Figma Early Career Week',
+      detail: 'Figma for Edu · December 2026',
+    },
+  ],
   socials: [
     { label: 'LinkedIn', url: 'https://www.linkedin.com/in/tracy-ann-jacot-5b7837187/', handle: 'tracy-ann-jacot' },
     { label: 'Behance', url: 'https://www.behance.net/tracyjacot', handle: 'tracyjacot' },

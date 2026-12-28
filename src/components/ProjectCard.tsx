@@ -41,7 +41,7 @@ export function ProjectCard({ project, index }: { project: Project; index: numbe
             </div>
           </dl>
           <span className={styles.cta}>
-            {project.cta ?? 'Read case study'}
+            {project.cta ?? 'View project'}
           </span>
         </div>
       </Link>

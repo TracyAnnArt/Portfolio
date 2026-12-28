@@ -39,7 +39,7 @@ export default function Home() {
         </div>
         <ProjectWheel projects={projects} />
         <div className={styles.heroCopy}>
-          <motion.p className="eyebrow" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.6 }}>
+          <motion.p className={`eyebrow ${styles.heroEyebrow}`} initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.6 }}>
             {profile.eyebrow}
           </motion.p>
           <motion.h2
@@ -68,7 +68,7 @@ export default function Home() {
               Explore selected work
             </Link>
             <Link to={{ hash: '#contact' }} className="btn btn-ghost">
-              Get in touch
+              Contact
             </Link>
           </motion.div>
         </div>
@@ -77,10 +77,12 @@ export default function Home() {
       <section id="work" className={`${styles.work} container`} aria-labelledby="work-title">
         <div className={styles.sectionHead}>
           <Reveal>
-            <p className="eyebrow">Selected work</p>
-            <h2 id="work-title" className={styles.sectionTitle}>
-              Designing around real <em>human</em> needs.
+            <h2 id="work-title" className={`${styles.sectionTitle} ${styles.workTitle}`}>
+              Selected work
             </h2>
+            <p className={styles.sectionTagline}>
+              Designing around real <em>human</em> needs.
+            </p>
             <p className={styles.sectionIntro}>
               A selection of product and brand projects, from early research and flows to polished prototypes and visual systems.
             </p>
@@ -105,6 +107,7 @@ export default function Home() {
         <p className="visually-hidden" aria-live="polite">
           Showing {visible.length} of {projects.length} projects
         </p>
+        {visible.length === 0 && <p className={styles.empty}>Projects coming soon.</p>}
         <motion.div layout className={styles.grid}>
           <AnimatePresence mode="popLayout">
             {visible.map((p, i) => (
@@ -123,9 +126,9 @@ export default function Home() {
       <section className={`${styles.about} container`} aria-labelledby="about-title">
         <div className={styles.aboutCopy}>
           <Reveal>
-            <p className="eyebrow">About</p>
+            <p className="eyebrow eyebrow-lg">About</p>
             <h2 id="about-title" className={styles.sectionTitle}>
-              Hi, I’m Tracy.
+              Same eye, new canvas.
             </h2>
             <p className={styles.sectionIntro}>{profile.bio[0]}</p>
           </Reveal>
@@ -138,7 +141,7 @@ export default function Home() {
               </Reveal>
             ))}
           </ol>
-          <Reveal>
+          <Reveal className={styles.aboutMore}>
             <Link to="/about" className="btn btn-ghost">
               More about me
             </Link>
@@ -148,7 +151,7 @@ export default function Home() {
 
       {profile.testimonials.length > 0 && (
         <section className={`${styles.testimonials} container`} aria-labelledby="kind-words">
-          <p id="kind-words" className="eyebrow">Kind words</p>
+          <p id="kind-words" className="eyebrow eyebrow-lg">Kind words</p>
           <div className={styles.quotes}>
             {profile.testimonials.map((t) => (
               <Reveal as="figure" key={t.name} className={styles.quote}>

@@ -53,7 +53,7 @@ export default function CaseStudy() {
         <p className="eyebrow">
           {project.tags.join(' · ')} <span className={styles.readTime}>· {readingTime(project)} min read</span>
         </p>
-        <KineticText text={project.title} className={styles.title} delay={0.1} />
+        <KineticText text={project.title} className={styles.title} delay={0} />
         <motion.p
           className={styles.intro}
           initial={{ opacity: 0, y: 20 }}
@@ -145,7 +145,7 @@ export default function CaseStudy() {
           {project.sections.map((s) => (
             <section key={s.id} id={s.id} className={styles.section} aria-labelledby={`${s.id}-title`}>
               <Reveal className={styles.sectionHead}>
-                {s.kicker && <p className="eyebrow">{s.kicker}</p>}
+                {s.kicker && <p className="eyebrow eyebrow-lg">{s.kicker}</p>}
                 <h2 id={`${s.id}-title`}>{s.title}</h2>
               </Reveal>
               {s.blocks.map((b, i) => (
@@ -159,7 +159,7 @@ export default function CaseStudy() {
       <section className={`${styles.next} container`} aria-label="Next project">
         <Link to={`/work/${next.slug}`} className={styles.nextLink} data-cursor="Next">
           <div>
-            <p className="eyebrow">Next project</p>
+            <p className="eyebrow eyebrow-lg">Next project</p>
             <p className={styles.nextTitle}>
               {next.title}
             </p>

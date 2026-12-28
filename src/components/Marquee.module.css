@@ -1,8 +1,22 @@
 .marquee {
   overflow: hidden;
-  padding-block: var(--space-m);
-  border-block: 1px solid var(--line);
   mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+/* painted lines above and below, like the divider above "Selected work" */
+.marquee::before,
+.marquee::after {
+  content: '';
+  display: block;
+  height: 0.5rem;
+  background-color: var(--olive);
+  -webkit-mask: var(--brush-mask) center / 100% 100% no-repeat;
+  mask: var(--brush-mask) center / 100% 100% no-repeat;
+}
+.marquee::before {
+  margin-bottom: var(--space-m);
+}
+.marquee::after {
+  margin-top: var(--space-m);
 }
 
 .track {

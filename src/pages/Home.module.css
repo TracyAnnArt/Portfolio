@@ -56,6 +56,10 @@
   text-align: center;
 }
 
+.heroCopy .heroEyebrow {
+  font-size: 2rem;
+}
+
 .headline {
   max-width: 44rem;
   font-size: var(--step-3);
@@ -80,7 +84,20 @@
 
 /* ---------- work ---------- */
 .work {
-  padding-block: var(--space-xl);
+  padding-block: 0 var(--space-xl); /* the hero's bottom padding matches the space under the divider */
+}
+
+/* Painted divider between the hero and the work section. Decorative. */
+.work::before {
+  content: '';
+  display: block;
+  width: min(100%, 57.8rem); /* spans the hero label, "Product design … storytelling" */
+  height: 1.75rem;
+  margin: 0 auto var(--space-l);
+  background-color: var(--olive);
+  /* the same stroke twice, one above the other */
+  -webkit-mask: var(--brush-mask) top / 100% 45% no-repeat, var(--brush-mask) bottom / 100% 45% no-repeat;
+  mask: var(--brush-mask) top / 100% 45% no-repeat, var(--brush-mask) bottom / 100% 45% no-repeat;
 }
 
 .sectionHead {
@@ -94,12 +111,27 @@
 
 .sectionTitle {
   max-width: 18ch;
-  margin-top: var(--space-xs);
   font-size: var(--step-4);
   font-weight: 500;
   letter-spacing: -0.03em;
 }
-.sectionTitle em {
+/* Large version of the .eyebrow label style. */
+.sectionTitle.workTitle {
+  font-size: 2rem;
+  font-family: var(--font-body);
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--olive);
+}
+
+.sectionTagline {
+  margin-top: var(--space-xs);
+  font-family: var(--font-display);
+  font-size: var(--step-3);
+  line-height: 1.2;
+}
+.sectionTagline em {
   font-style: italic;
   color: var(--olive);
   font-variation-settings: 'SOFT' 100, 'WONK' 1;
@@ -113,6 +145,7 @@
 }
 
 .sectionHead .sectionTitle,
+.sectionHead .sectionTagline,
 .sectionHead .sectionIntro {
   margin-inline: auto;
 }
@@ -138,18 +171,48 @@
   letter-spacing: 0.08em;
   text-transform: uppercase;
   cursor: pointer;
+  transition: translate 0.35s var(--ease-out);
+}
+.filter:hover,
+.filter:focus-visible {
+  translate: 0 -0.15rem;
 }
 .pill {
   position: absolute;
   inset: 0;
   border-radius: inherit;
   background: var(--accent);
+  box-shadow: 0 0.5rem 1.25rem -0.25rem color-mix(in srgb, var(--glow) 55%, transparent);
 }
 .filterLabel {
   position: relative;
 }
 .filter[aria-pressed='true'] .filterLabel {
   color: var(--on-accent);
+}
+/* brush stroke that paints in under the label on hover, like the nav */
+.filterLabel::after {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  bottom: -0.45rem;
+  height: 0.35rem;
+  background: var(--olive);
+  -webkit-mask: var(--brush-mask) center / 100% 100% no-repeat;
+  mask: var(--brush-mask) center / 100% 100% no-repeat;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s var(--ease-out);
+}
+.filter[aria-pressed='false']:hover .filterLabel::after,
+.filter[aria-pressed='false']:focus-visible .filterLabel::after {
+  transform: scaleX(1);
+}
+
+.empty {
+  color: var(--muted);
+  font-size: var(--step-1);
+  text-align: center;
 }
 
 .grid {
@@ -181,6 +244,10 @@
   display: grid;
   gap: var(--space-l);
   justify-items: start;
+}
+
+.aboutMore {
+  justify-self: end;
 }
 
 .process {

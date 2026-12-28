@@ -5,7 +5,7 @@ export const friendlyFeathers: Project = {
   slug: 'friendly-feathers',
   title: 'Friendly Feathers',
   tags: ['Mobile product', 'UX/UI', 'Prototype'],
-  categories: ['apps', 'research'],
+  categories: ['apps'],
   summary:
     'Exploring how one bird-first app could bring vet discovery, adoption, species information, and community into a more coherent experience.',
   intro:
