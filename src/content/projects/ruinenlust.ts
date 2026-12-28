@@ -5,7 +5,7 @@ export const ruinenlust: Project = {
   slug: 'ruinenlust',
   title: 'RuinenLust Expeditions',
   tags: ['Web product', 'Booking experience', 'Prototype'],
-  categories: ['websites', 'research', 'brand'],
+  categories: ['websites', 'brand'],
   summary:
     'Designing a clear route from discovering unusual history expeditions to understanding the experience and reserving a place.',
   intro:

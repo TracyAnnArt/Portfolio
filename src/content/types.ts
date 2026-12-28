@@ -52,7 +52,24 @@ export type Block =
    */
   | { type: 'decision'; id: string; heading: string; chose: string; alternatives: string[]; why: string }
   /** How the design would be validated: metrics and targets, never claimed results. */
-  | { type: 'measure'; heading?: string; intro?: string; items: { metric: string; why: string }[] };
+  | { type: 'measure'; heading?: string; intro?: string; items: { metric: string; why: string }[] }
+  /** Results of usability sessions that were actually run. Never fill with sample or estimated data. */
+  | {
+      type: 'usability';
+      heading?: string;
+      summary: string;
+      /** When the sessions were run, e.g. "January 2027". */
+      date: string;
+      participants: { id: string; profile: string }[];
+      methods: { name: string; detail: string }[];
+      /** `success` of `total` participants finished unaided. `seq` is the 1–7 ease rating. */
+      tasks: { task: string; success: number; total: number; medianSeconds?: number; seq?: number }[];
+      /** System Usability Scale, 0–100, averaged over `n` participants. */
+      sus?: { score: number; n: number };
+      findings: { found: string; changed: string; image?: ImageRef }[];
+    }
+  /** Clickable Figma prototype. `url` is the share link (figma.com/proto/...), viewable by anyone with it. */
+  | { type: 'prototype'; heading?: string; url: string; title: string; poster?: ImageRef };
 
 export interface Section {
   id: string;
@@ -119,6 +136,8 @@ export interface Profile {
   tools: string[];
   education: { years: string; degree: string; school: string; place: string }[];
   certifications: { title: string; issuer?: string; url?: string }[];
+  /** Events attended or shown at. `detail` is venue and date, only when known. */
+  events: { title: string; detail?: string }[];
   experience: { years: string; title: string; org: string; body?: string }[];
   testimonials: { quote: string; name: string; title: string }[];
   socials: { label: string; url: string; handle: string }[];

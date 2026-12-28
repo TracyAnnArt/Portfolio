@@ -5,7 +5,7 @@ export const brewblitz: Project = {
   slug: 'brewblitz',
   title: 'BrewBlitz',
   tags: ['Mobile product', 'UX/UI', 'Prototype'],
-  categories: ['apps', 'research'],
+  categories: ['apps'],
   summary:
     'Bringing pickup ordering, home subscriptions, and rewards into one coffee experience designed around busy daily routines.',
   intro:
@@ -14,7 +14,7 @@ export const brewblitz: Project = {
   hero: { src: 'brewblitz/BrewBlitz_Hero_Landscape.png', alt: 'BrewBlitz coffee ordering app displayed on a phone' },
   accent: '#EBD6B5',
   role: 'Product designer · end to end (UX research, brand identity & UI systems)',
-  tools: 'Adobe XD, Photoshop, Illustrator',
+  tools: 'Figma (rebuilt from Adobe XD), Photoshop, Illustrator',
   focus: 'Ordering, subscriptions, loyalty',
   deliverables: 'Research, IA, wireframes, hi-fi prototype and a brand system across app and packaging',
   tldr: {

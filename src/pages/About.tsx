@@ -13,7 +13,7 @@ export default function About() {
     <>
       <header className={`${styles.hero} container`}>
         <div className={styles.heroCopy}>
-          <p className="eyebrow">About</p>
+          <p className="eyebrow eyebrow-lg">About</p>
           <KineticText text="Artist’s eye, product mind." className={styles.title} delay={0.1} />
           {profile.bio.map((p, i) => (
             <Reveal key={i} delay={0.3 + i * 0.1}>
@@ -55,7 +55,7 @@ export default function About() {
         </ol>
       </section>
 
-      <Studio eyebrow="Studio practice" />
+      <Studio />
 
       <section className={`${styles.section} container`} aria-labelledby="now-title">
         <Reveal className={styles.now}>
@@ -163,6 +163,20 @@ export default function About() {
                 <span>{c.title}</span>
               )}
               {c.issuer && <span className={styles.muted}>{c.issuer}</span>}
+            </Reveal>
+          ))}
+        </ul>
+      </section>
+
+      <section className={`${styles.section} container`} aria-labelledby="events-title">
+        <Reveal>
+          <h2 id="events-title" className={styles.h2}>Events</h2>
+        </Reveal>
+        <ul className={styles.certs}>
+          {profile.events.map((e, i) => (
+            <Reveal as="li" key={e.title} delay={i * 0.05}>
+              <span>{e.title}</span>
+              {e.detail && <span className={styles.muted}>{e.detail}</span>}
             </Reveal>
           ))}
         </ul>

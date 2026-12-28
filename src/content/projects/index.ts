@@ -35,6 +35,13 @@ const projectText = (p: Project): string[] => [
           return [b.heading, b.chose, ...b.alternatives, b.why];
         case 'measure':
           return [b.intro ?? '', ...b.items.flatMap((i) => [i.metric, i.why])];
+        case 'usability':
+          return [
+            b.summary,
+            ...b.methods.flatMap((m) => [m.name, m.detail]),
+            ...b.tasks.map((t) => t.task),
+            ...b.findings.flatMap((f) => [f.found, f.changed]),
+          ];
         default:
           return [];
       }
