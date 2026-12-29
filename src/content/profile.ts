@@ -8,7 +8,7 @@ export const profile: Profile = {
   availability: '',
   email: 'tracyannjacot@gmail.com',
   // Hosted PDF in public/resume/. Replace the file (same name) to update the resume everywhere.
-  resumeUrl: `${import.meta.env.BASE_URL}resume/Tracy-Ann-Jacot-Resume.pdf`,
+  resumeUrl: `${import.meta.env.BASE_URL}resume/Resume_Tracy_Ann_Jacot_dec_2026.docx.pdf`,
   photo: { src: 'IMG_8071.JPG', alt: 'Portrait of Tracy Ann Jacot' },
   aboutPhoto: { src: 'IMG_8067.JPG', alt: 'Tracy Ann Jacot in a black blazer on a lamp-lit city street at night' },
   portrait: { src: 'IMG_8068.JPG', alt: 'Tracy Ann Jacot in a black blazer and brown shirt on a city street at dusk' },
