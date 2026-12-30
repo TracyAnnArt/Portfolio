@@ -87,13 +87,13 @@ legacy/                    old static site (reference only, not deployed)
 
 **Home (`/`)**
 - Hero (centered on one axis): the name in kinetic type (letters rise in; hover changes weight and softness), the project wheel, then the eyebrow, headline, intro and two CTAs grouped together. An availability badge appears above the name only when `profile.availability` is set. Wheel cards glow on hover (`--glow`, olive on light themes, lime on dark).
-- Project wheel (`ProjectWheel.tsx`): the four covers on a curve. Turns by drag, sideways swipe, arrow keys or previous/next buttons; auto-turns with a pause button, and holds on hover or focus. Inspired by the curved featured-work row on spencergabor.work, built from scratch with Tracy's own images.
-- Selected work: filter tabs (All / Apps / Websites / Brand identity / Research) with an animated pill. Project cards show a cover, tags, summary, focus and deliverables. On hover every card behaves the same way (image zoom, italic title); cards intentionally have no video previews.
+- Project wheel (`ProjectWheel.tsx`): every project cover on a curve. Turns by drag, sideways swipe, arrow keys or previous/next buttons; auto-turns with a pause button, and holds on hover or focus. Inspired by the curved featured-work row on spencergabor.work, built from scratch with Tracy's own images.
+- Selected work: filter tabs (All / Apps / Websites / Brand identity / Research) with an animated pill. Project cards show a cover, tags, summary, focus and deliverables. On hover every card behaves the same way (image zoom, italic title); cards intentionally have no video previews. An odd last card spans both columns.
 - Capabilities and tools marquee (pauses on hover; shown as a static list with reduced motion).
 - About teaser: photo, bio and a 4-step process.
 - Testimonials: rendered only when `profile.testimonials` has entries.
 
-**Case study (`/work/:slug`)**: `brewblitz`, `friendly-feathers`, `ruinenlust`, `sunflower-sweets`
+**Case study (`/work/:slug`)**: `boxfox`, `brewblitz`, `friendly-feathers`, `ruinenlust`, `sunflower-sweets`
 - Reading-progress bar, kinetic title, intro, meta row (Role / Tools / Focus / Delivered).
 - Hero image with a clip-reveal.
 - Eyebrow shows the reading time (`readingTime()` in `projects/index.ts`). A "Key decisions" strip links to the project's `decision` blocks.
@@ -105,6 +105,10 @@ legacy/                    old static site (reference only, not deployed)
   - `prototype`: click-to-load Figma embed.
   - `insight`: research finding → design implication cards.
   - `decision`: a decision card (chose / over / why) with an `id` that the Key decisions strip links to. Alternatives and reasoning must be true to the project; frame them as trade-offs, never as invented experiments.
+  - `chart`: survey percentages as labeled bars. Only use figures stated in the source; explain anything missing in `note`.
+  - `journey`: a persona's journey as a delivery route. Stops are buttons (click, Tab or arrow keys); nothing moves on its own.
+  - `swatches`: color palette grouped by role, with names, hex values and uses as text.
+  - `split` media can also be `screens`: one or two phone screens side by side.
   - `measure`: "How I'd validate it", meaning metrics and why they matter. Never state targets as achieved results.
 - Images open in a `<dialog>` lightbox with arrow-key navigation, and a before/after slider shows low-fi vs hi-fi.
 - Next-project card.

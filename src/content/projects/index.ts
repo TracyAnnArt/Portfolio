@@ -1,11 +1,12 @@
 import type { Category, Project } from '../types';
+import { boxfox } from './boxfox';
 import { brewblitz } from './brewblitz';
 import { friendlyFeathers } from './friendly-feathers';
 import { ruinenlust } from './ruinenlust';
 import { sunflowerSweets } from './sunflower-sweets';
 
 /** Display order on the home page. */
-export const projects: Project[] = [brewblitz, friendlyFeathers, ruinenlust, sunflowerSweets];
+export const projects: Project[] = [boxfox, brewblitz, friendlyFeathers, ruinenlust, sunflowerSweets];
 
 export const getProject = (slug: string | undefined) => projects.find((p) => p.slug === slug);
 
@@ -35,6 +36,12 @@ const projectText = (p: Project): string[] => [
           return [b.heading, b.chose, ...b.alternatives, b.why];
         case 'measure':
           return [b.intro ?? '', ...b.items.flatMap((i) => [i.metric, i.why])];
+        case 'chart':
+          return [b.heading, b.intro ?? '', ...b.items.map((i) => i.label), b.note ?? ''];
+        case 'journey':
+          return [b.heading, b.intro ?? '', ...b.stops.flatMap((s) => [s.name, s.action, ...s.tasks, s.feeling, s.opportunity])];
+        case 'swatches':
+          return b.groups.flatMap((g) => g.colors.flatMap((c) => [c.name, c.use ?? '']));
         case 'usability':
           return [
             b.summary,

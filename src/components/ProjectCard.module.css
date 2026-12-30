@@ -108,3 +108,15 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* An odd card out at the end of the two-column grid spans it, with the image beside the text. */
+@media (min-width: 56.01rem) {
+  .card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+  .card:last-child:nth-child(odd) .link {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    align-items: center;
+    gap: var(--space-l);
+  }
+}

@@ -1,4 +1,565 @@
 {
+ "BoxFox/BoxFox hero.png": {
+  "type": "image",
+  "w": 2400,
+  "h": 1800,
+  "srcset": [
+   {
+    "w": 480,
+    "file": "media/boxfox/boxfox-boxfox-hero-bbfc3c-480.webp"
+   },
+   {
+    "w": 960,
+    "file": "media/boxfox/boxfox-boxfox-hero-bbfc3c-960.webp"
+   },
+   {
+    "w": 1600,
+    "file": "media/boxfox/boxfox-boxfox-hero-bbfc3c-1600.webp"
+   },
+   {
+    "w": 2400,
+    "file": "media/boxfox/boxfox-boxfox-hero-bbfc3c-2400.webp"
+   }
+  ],
+  "placeholder": "data:image/webp;base64,UklGRuoAAABXRUJQVlA4IN4AAAAQBQCdASoYABIAPu1wsFKppiSiqAgBMB2JbACnFBDvGppfRU5ezVJsXn/r91KY/0pAAP7xH077IyiGcpQYiHTc/+tyS4mU/XyESywTrjts5VtL6VxdF9Rhy2TCw1kV/eNvulKsJUX2Z1A2WsEkZNrbW6Wt6rBXRe+J+UL2VocFihN4kgxG/epIIMIxH61uxhlVLKlGsiLL/ngnMPN6KFn6IlzBUdyqzwf5OSuAJ3/Tvcz7h5b0i3M6LRVhZXXesKThtPyq5rsDxbC2s5d0buiR3OAQ1IJCvihmWd19AAA=",
+  "srcSize": 4395692
+ },
+ "BoxFox/Brand/BoxFox logo.png": {
+  "type": "image",
+  "w": 961,
+  "h": 476,
+  "srcset": [
+   {
+    "w": 480,
+    "file": "media/boxfox/boxfox-brand-boxfox-logo-77065d-480.webp"
+   },
+   {
+    "w": 960,
+    "file": "media/boxfox/boxfox-brand-boxfox-logo-77065d-960.webp"
+   },
+   {
+    "w": 961,
+    "file": "media/boxfox/boxfox-brand-boxfox-logo-77065d-961.webp"
+   }
+  ],
+  "placeholder": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAwCdASoYAAwAPu1iqk4ppaQiMAgBMB2JZwC/OCK4Vj//0/7+TaAAAP7vxoQS5MeGffgpDwcZyXrtKWkbDqpYICakrYCssUVXgJEh3P/hlJ8Of38RW42y3NDSRbRshbCIAA==",
+  "srcSize": 17300
+ },
+ "BoxFox/Brand/Component library.png": {
+  "type": "image",
+  "w": 1616,
+  "h": 612,
+  "srcset": [
+   {
+    "w": 480,
+    "file": "media/boxfox/boxfox-brand-component-library-7174b7-480.webp"
+   },
+   {
+    "w": 960,
+    "file": "media/boxfox/boxfox-brand-component-library-7174b7-960.webp"
+   },
+   {
+    "w": 1600,
+    "file": "media/boxfox/boxfox-brand-component-library-7174b7-1600.webp"
+   },
+   {
+    "w": 1616,
+    "file": "media/boxfox/boxfox-brand-component-library-7174b7-1616.webp"
+   }
+  ],
+  "placeholder": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAwCdASoYAAkAPu1orU2ppqSiMAgBMB2JQBYdhDw7df9xjc0KTgAA/vHT+vuW1MToBSfqoA7j23oNeXaztoO8Dfj08IzCQKthoIpITCfy2qEC+AA=",
+  "srcSize": 48224
+ },
+ "BoxFox/Brand/Pax Dash.png": {
+  "type": "image",
+  "w": 1200,
+  "h": 1200,
+  "srcset": [
+   {
+    "w": 480,
+    "file": "media/boxfox/boxfox-brand-pax-dash-89edfe-480.webp"
+   },
+   {
+    "w": 960,
+    "file": "media/boxfox/boxfox-brand-pax-dash-89edfe-960.webp"
+   },
+   {
+    "w": 1200,
+    "file": "media/boxfox/boxfox-brand-pax-dash-89edfe-1200.webp"
+   }
+  ],
+  "placeholder": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAADwBACdASoYABgAPu1srlCppaQiqAqpMB2JbAC7DiABykyGZW8KWYTq5826aczKjyAA/u/DTa7SNVj2PI1T0bDaPg+O3Oq9oaNSATnmwfm0oSsHMkz/hEeWXo1UfCEZWb3zjzkcqYjdPBl0cXTh2kijPfRdpUXY/UK3/rIzNiwOfu8krzbhLA98wAA=",
+  "srcSize": 205564
+ },
+ "BoxFox/Brand/Site map.png": {
+  "type": "image",
+  "w": 1436,
+  "h": 768,
+  "srcset": [
+   {
+    "w": 480,
+    "file": "media/boxfox/boxfox-brand-site-map-514c2f-480.webp"
+   },
+   {
+    "w": 960,
+    "file": "media/boxfox/boxfox-brand-site-map-514c2f-960.webp"
+   },
+   {
+    "w": 1436,
+    "file": "media/boxfox/boxfox-brand-site-map-514c2f-1436.webp"
+   }
+  ],
+  "placeholder": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAQAwCdASoYAA0APu1iqU2ppaOiMAgBMB2JYwAAW+lk2dAA/vHSb6RvmoszVvJEO3Iknc2TMPexVXtYkgnnkzMstLf0eYKT0Zo4prjtNocGyT+0fb27O+TVIQ1Ve/mg4kIdO/usoRsvwEAA",
+  "srcSize": 30133
+ },
+ "BoxFox/Brand/Typography.png": {
+  "type": "image",
+  "w": 1086,
+  "h": 489,
+  "srcset": [
+   {
+    "w": 480,
+    "file": "media/boxfox/boxfox-brand-typography-6ab56f-480.webp"
+   },
+   {
+    "w": 960,
+    "file": "media/boxfox/boxfox-brand-typography-6ab56f-960.webp"
+   },
+   {
+    "w": 1086,
+    "file": "media/boxfox/boxfox-brand-typography-6ab56f-1086.webp"
+   }
+  ],
+  "placeholder": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACQAwCdASoYAAsAPu1iqU2ppaOiMAgBMB2JaQAAWkXD73o8LKgAAP7kBwxPfZOrgPaTbHBwL7jcwd17U6ygAAAA",
+  "srcSize": 37161
+ },
+ "BoxFox/Brand/Vixie Dash.png": {
+  "type": "image",
+  "w": 1200,
+  "h": 1200,
+  "srcset": [
+   {
+    "w": 480,
+    "file": "media/boxfox/boxfox-brand-vixie-dash-45f831-480.webp"
+   },
+   {
+    "w": 960,
+    "file": "media/boxfox/boxfox-brand-vixie-dash-45f831-960.webp"
+   },
+   {
+    "w": 1200,
+    "file": "media/boxfox/boxfox-brand-vixie-dash-45f831-1200.webp"
+   }
+  ],
+  "placeholder": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAABwBACdASoYABgAPuVgp02pJaOiMAwBIByJaAC2yCG8ET5tDKxmhFgncGHQUAD+779dk0svWWMJCk2BEan3rL1IcAaLVtZtie9aQoKxY8aRE6utfOrV8YnHpZVIM4MZATinlSt/QZ8s3M6/et4plbLe9wYjJQtREzLesYKzUbxgAA==",
+  "srcSize": 167963
+ },
+ "BoxFox/Hi-fi/Common questions.png": {
+  "type": "image",
+  "w": 1320,
+  "h": 2868,
+  "srcset": [
+   {
+    "w": 480,
+    "file": "media/boxfox/boxfox-hi-fi-common-questions-dbec5f-480.webp"
+   },
+   {
+    "w": 960,
+    "file": "media/boxfox/boxfox-hi-fi-common-questions-dbec5f-960.webp"
+   },
+   {
+    "w": 1320,
+    "file": "media/boxfox/boxfox-hi-fi-common-questions-dbec5f-1320.webp"
+   }
+  ],
+  "placeholder": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAABwBQCdASoYADQAPu1yrFMppqOipAtpMB2JaTN/t8x0AkcgGM9CC5YqVa9W9MkcUolbCdLAAP7vwog7I8Pk7uSSMqfQ4tHJW8ccNSwxuvOgIEk85iRmkk9Dx1DTK7A8+lB3cuPTJK7W7pUydkmO0JIMBaGwfo19Iz+BZMGQMdOka8ySkgKCsKGDmP7wGJ0aZxdUTKwfk2zHNWpvYezkETYNauawAAAA",
+  "srcSize": 286784
+ },
+ "BoxFox/Hi-fi/Home - active shipments mockup.png": {
+  "type": "image",
+  "w": 1800,
+  "h": 1950,
+  "srcset": [
+   {
+    "w": 480,
+    "file": "media/boxfox/boxfox-hi-fi-home-active-shipments-mockup-8a2c75-480.webp"
+   },
+   {
+    "w": 960,
+    "file": "media/boxfox/boxfox-hi-fi-home-active-shipments-mockup-8a2c75-960.webp"
+   },
+   {
+    "w": 1600,
+    "file": "media/boxfox/boxfox-hi-fi-home-active-shipments-mockup-8a2c75-1600.webp"
+   },
+   {
+    "w": 1800,
+    "file": "media/boxfox/boxfox-hi-fi-home-active-shipments-mockup-8a2c75-1800.webp"
+   }
+  ],
+  "placeholder": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAACwBACdASoYABoAPu1mq0+ppSOiMBgIATAdiWcAxNgQ/VijerxzHGpb5psip5AAAP7v0ixkOoCPV67+B7OWZmU73wB+87FquChDBSS7jmDANyf+V/ABLUA+Lc6BT27que8AB8QA",
+  "srcSize": 561669
+ },
+ "BoxFox/Hi-fi/Home - delivered, dark.png": {
+  "type": "image",
+  "w": 1320,
+  "h": 2868,
+  "srcset": [
+   {
+    "w": 480,
+    "file": "media/boxfox/boxfox-hi-fi-home-delivered-dark-35ac27-480.webp"
+   },
+   {
+    "w": 960,
+    "file": "media/boxfox/boxfox-hi-fi-home-delivered-dark-35ac27-960.webp"
+   },
+   {
+    "w": 1320,
+    "file": "media/boxfox/boxfox-hi-fi-home-delivered-dark-35ac27-1320.webp"
+   }
+  ],
+  "placeholder": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAAAQBQCdASoYADQAPu1mrFCppSQisBQIATAdiWUAzuwosu0YmF6od53hxaY/9wK7BfKAAP7qNVQCOwKfGAeH+9eA6Tu2wHZeBGtYlyN41D0PpZ+NHjRqFo7hplPggGjNL3T1rh40yWHn4SuwZmjhEKj92XyPDONlZO1WHdAprF9LeSZVR7ods1Bh8X9M9bS0G1qWKDJJKX64fwMgGWe9rm8dFUvthB2AF8AAAA==",
+  "srcSize": 190939
+ },
+ "BoxFox/Hi-fi/Home - delivered.png": {
+  "type": "image",
+  "w": 1320,
+  "h": 2868,
+  "srcset": [
+   {
+    "w": 480,
+    "file": "media/boxfox/boxfox-hi-fi-home-delivered-cfba89-480.webp"
+   },
+   {
+    "w": 960,
+    "file": "media/boxfox/boxfox-hi-fi-home-delivered-cfba89-960.webp"
+   },
+   {
+    "w": 1320,
+    "file": "media/boxfox/boxfox-hi-fi-home-delivered-cfba89-1320.webp"
+   }
+  ],
+  "placeholder": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAACQBQCdASoYADQAPu1cqU4ppKOiMBgMATAdiWUAynssAMj3+qddZGoT2fNkxGNyqPjAV25VpAD+6zGlrI3bCLQzGGRGODuXAtOO3+/b3Df1apI7CVsiw8fXz7oU0a01KRXook829OaALpMvQkkB0qBABUvtvqVyD04Gs6IFs6DzORwm6HWYXRlEpbCiqXM/0KXELooES+fmgdKWjSXKXSIkwYHALJMmEi38QB0cnxSAS4n8aNAn9uBHAAA=",
+  "srcSize": 199554
+ },
+ "BoxFox/Hi-fi/Home - no shipments, dark.svg": {
+  "type": "svg",
+  "w": 440,
+  "h": 956,
+  "file": "media/boxfox/boxfox-hi-fi-home-no-shipments-dark-991df8.svg",
+  "placeholder": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4WAoAAAAQAAAAFwAAMwAAQUxQSCIAAAABF6AgbQPGv+V2x0ZExBmIBCCwzDTfJU2M6P8EYMyyKm8AVlA4IJgAAAAwBQCdASoYADQAPu1oq08ppiOiMBgIATAdiUAZQAZU+wC026OTtkA8ooX5VMy5O28gAAD+6f4uwdhGtiR6fzgRsLDLQLWhp3upZuumKambuj0lj3Qk1G/zp8eiFdva8G64uIP3BOS1zbsAB03+vifAFDl09W+vJ8ELMlpO4sxvMSYFu99jahHSsdPkm6pgBvndtiaSPKAAAA==",
+  "srcSize": 183739
+ },
+ "BoxFox/Hi-fi/Home - no shipments.svg": {
+  "type": "svg",
+  "w": 440,
+  "h": 956,
+  "file": "media/boxfox/boxfox-hi-fi-home-no-shipments-f09c9e.svg",
+  "placeholder": "data:image/webp;base64,UklGRvQAAABXRUJQVlA4WAoAAAAQAAAAFwAAMwAAQUxQSCIAAAABF6AgbQPGv+V2x0ZExBmIBCCwzDTfJU2M6P8EYMyyKm8AVlA4IKwAAADQBACdASoYADQAPu1kqE2ppaOiMBgMATAdiWMAyCANo/QbtwZUdRLKsdNMbheAAAD+6zGlq2vC9XpBt6XEVGwxUMch+Rm2E8tRtrHDUiTgnRtfsXiRSauXgkW6451mTMrad5/wax8VAJex1jMyEyZeDR8u1cfHihMoCCubDgEr/i6zcvGAnkVIXgJfUuh518HeGeEv8Wbk3zSNODNvYMoYQwTiHFvm2JpIVAAA",
+  "srcSize": 184136
+ },
+ "BoxFox/Hi-fi/Home - nothing delivered yet.svg": {
+  "type": "svg",
+  "w": 440,
+  "h": 956,
+  "file": "media/boxfox/boxfox-hi-fi-home-nothing-delivered-yet-9dda73.svg",
+  "placeholder": "data:image/webp;base64,UklGRvQAAABXRUJQVlA4WAoAAAAQAAAAFwAAMwAAQUxQSCIAAAABF6AgbQPGv+V2x0ZExBmIBCCwzDTfJU2M6P8EYMyyKm8AVlA4IKwAAADQBACdASoYADQAPu1kqE2ppaOiMBgMATAdiWMAyCANo/QbtwZUky5lsQo7PSBwAAD+6zGlq2vC9XpBt6XEVGwxUOAxqXcTwuj8y9O6etXD0jlvMM8dkJUesStGAAmiVSglR5kKaYDyF961DLOQxH3kwSzt+fOzOSmyeEKw3ItNi+IXwiyarLdsgtv4PH1LZUIK+BAxs6SyBrsB8vyRKoFg0wFdsooR5yF25IAA",
+  "srcSize": 180454
+ },
+ "BoxFox/Hi-fi/Log in.svg": {
+  "type": "svg",
+  "w": 440,
+  "h": 956,
+  "file": "media/boxfox/boxfox-hi-fi-log-in-c012fb.svg",
+  "placeholder": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4WAoAAAAQAAAAFwAAMwAAQUxQSCIAAAABF6AgbQPGv+V2x0ZExBmIBCCwzDTfJU2M6P8EYMyyKm8AVlA4IGwAAAAQBACdASoYADQAPu1qrVAppiQirAgBMB2JZwDKxf/gQ4f/nFJCkx3yiAD+79Ioxp7csFxOOgvBJBJTA6/OJed2eAI7BOGFWpLbOzYLotymm/3PGguZmDIElF2T8tCMYYfIwP2pT09yinQAAAA=",
+  "srcSize": 50889
+ },
+ "BoxFox/Hi-fi/New parcel - not found, dark.svg": {
+  "type": "svg",
+  "w": 440,
+  "h": 956,
+  "file": "media/boxfox/boxfox-hi-fi-new-parcel-not-found-dark-586832.svg",
+  "placeholder": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4WAoAAAAQAAAAFwAAMwAAQUxQSCIAAAABF6AgbQPGv+V2x0ZExBmIBCCwzDTfJU2M6P8EYMyyKm8AVlA4IGYAAADwBACdASoYADQAPu1wqFAppqOirBqpmTAdiWcA0Rn/4B5IEwcG9e/1pFVJCeAGyaAA/uvfr9630EM84cckONsVFT8n8vlP65F1INyhPb0dH0AQnZnt6IimonNO9bMK6zh2pokAAAA=",
+  "srcSize": 63956
+ },
+ "BoxFox/Hi-fi/New parcel - not found.svg": {
+  "type": "svg",
+  "w": 440,
+  "h": 956,
+  "file": "media/boxfox/boxfox-hi-fi-new-parcel-not-found-3bbb73.svg",
+  "placeholder": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4WAoAAAAQAAAAFwAAMwAAQUxQSCIAAAABF6AgbQPGv+V2x0ZExBmIBCCwzDTfJU2M6P8EYMyyKm8AVlA4IGwAAABwBQCdASoYADQAPu1oqE8ppiOiLAmZMB2JZwDPsf/gLYobH2T2TfhNUyauUUKUTZb37lYAAP7vv5Y2n1cG6F0OFp4RcU2UThINMsocXH+uB2cRKQZj0bVIYh/G9kHCeaXEyMkb2IG6usxIAAA=",
+  "srcSize": 63956
+ },
+ "BoxFox/Hi-fi/New parcel, dark.svg": {
+  "type": "svg",
+  "w": 440,
+  "h": 956,
+  "file": "media/boxfox/boxfox-hi-fi-new-parcel-dark-509343.svg",
+  "placeholder": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4WAoAAAAQAAAAFwAAMwAAQUxQSCIAAAABF6AgbQPGv+V2x0ZExBmIBCCwzDTfJU2M6P8EYMyyKm8AVlA4IFgAAACwAwCdASoYADQAPu1urlAppqQirAgBMB2JZwBTAAd/hr7rCrlDQAD+7n5NTRMX8IGv7oNmPV/Tz1McLKHcqD1N95bEPE5Zu29s9uHbTIAVhbAKKTVc7AAA",
+  "srcSize": 29040
+ },
+ "BoxFox/Hi-fi/New parcel.svg": {
+  "type": "svg",
+  "w": 440,
+  "h": 956,
+  "file": "media/boxfox/boxfox-hi-fi-new-parcel-544edf.svg",
+  "placeholder": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4WAoAAAAQAAAAFwAAMwAAQUxQSCIAAAABF6AgbQPGv+V2x0ZExBmIBCCwzDTfJU2M6P8EYMyyKm8AVlA4IGgAAACQBACdASoYADQAPu1wqVAppyOirBqpmTAdiWcA0nARAUHNkqeFviKLvgLp/AAA/u+/lk/xHAZgZaDZpugAxG9vQCDOJrQ9o/6IXrfVvn6K/AxwXmsAjHxlL9x/1k026jPdMn1QuKAAAA==",
+  "srcSize": 29040
+ },
+ "BoxFox/Hi-fi/Notifications, dark.svg": {
+  "type": "svg",
+  "w": 440,
+  "h": 956,
+  "file": "media/boxfox/boxfox-hi-fi-notifications-dark-42054a.svg",
+  "placeholder": "data:image/webp;base64,UklGRhgBAABXRUJQVlA4WAoAAAAQAAAAFwAAMwAAQUxQSCIAAAABF6AgbQPGv+V2x0ZExBmIBCCwzDTfJU2M6P8EYMyyKm8AVlA4INAAAADQBgCdASoYADQAPu1kqk6ppaOiMBv4ATAdiWcBBgGeaxGEhPXaYUajtdhULsGYpwcgT5QaDAltsYKBbEvqtgAA/uvd1pFphLG8gCjgDZHT5XMmeyLEfUTIDLW5bqSJo3e0JMdfJ+RZmBxA5w7AUbkZBMb21OJfMYgWQHBL5U8EdwFpMdCV7teI5guoQv/hsgHzaxaiVxpH7GulOTfu0qQfCvjH4DjzxJSc0VOKabghWTLPQPkNxwpGACi4IUbeMhU8z/61n/IG/vVDm1wgAAAA",
+  "srcSize": 250826
+ },
+ "BoxFox/Hi-fi/Notifications.svg": {
+  "type": "svg",
+  "w": 440,
+  "h": 956,
+  "file": "media/boxfox/boxfox-hi-fi-notifications-63b252.svg",
+  "placeholder": "data:image/webp;base64,UklGRggBAABXRUJQVlA4WAoAAAAQAAAAFwAAMwAAQUxQSCIAAAABF6AgbQPGv+V2x0ZExBmIBCCwzDTfJU2M6P8EYMyyKm8AVlA4IMAAAABQBgCdASoYADQAPu1wslIppiSiqBgJWTAdiWcA0BgIkO7QYsBov4i7CK1CPch+4D6/rkmjCL/+jbM9AAD+78KIOyPD5O7+0VmdbRbso2NXIFVntRtrh3IP6QSU+Jo1FTzmJHQZQ4PTzugzMDbTLeynHJtMRsrAm4OJmzQnDTG4ccQS/xPYRNoQMStrV24UP8V0CAIQYYSvXe4wW9JgQ2tpy/EAM/o2ARHD3ZjBW9Q/n8LFx2fmZDWorhT6TjQAAAA=",
+  "srcSize": 250813
+ },
+ "BoxFox/Hi-fi/Parcel tracking - delivered, dark.png": {
+  "type": "image",
+  "w": 1320,
+  "h": 2868,
+  "srcset": [
+   {
+    "w": 480,
+    "file": "media/boxfox/boxfox-hi-fi-parcel-tracking-delivered-dark-529279-480.webp"
+   },
+   {
+    "w": 960,
+    "file": "media/boxfox/boxfox-hi-fi-parcel-tracking-delivered-dark-529279-960.webp"
+   },
+   {
+    "w": 1320,
+    "file": "media/boxfox/boxfox-hi-fi-parcel-tracking-delivered-dark-529279-1320.webp"
+   }
+  ],
+  "placeholder": "data:image/webp;base64,UklGRuwAAABXRUJQVlA4IOAAAABwBQCdASoYADQAPu1gq04ppSQiM/M6qTAdiWUAyRAzXoZNPdyCzDZ9UjlAmQK85IQfoB1QAP7w151vx6hyvTtNUfIDGHiI7lzyNvDMmjlpBI0du+YXwtz2DWQw5I+dgEbMMHruwATDpW/pu9XPPSw7KAXslIazVCMyuGZfdhJ865IkjIznjnLjJQ/wGIAqZ3g1uTjj7gGw2vHFHexMwIWIEnee36VsRi5TmZw7qXg/wSZhIfnUrEzL90s/bs4+w5s9YxQMMnnmZ3n1vXA9ynE9G5WS5heZNcmr7BkOlmsAAA==",
+  "srcSize": 1391131
+ },
+ "BoxFox/Hi-fi/Parcel tracking - delivered.png": {
+  "type": "image",
+  "w": 1320,
+  "h": 2868,
+  "srcset": [
+   {
+    "w": 480,
+    "file": "media/boxfox/boxfox-hi-fi-parcel-tracking-delivered-67bda1-480.webp"
+   },
+   {
+    "w": 960,
+    "file": "media/boxfox/boxfox-hi-fi-parcel-tracking-delivered-67bda1-960.webp"
+   },
+   {
+    "w": 1320,
+    "file": "media/boxfox/boxfox-hi-fi-parcel-tracking-delivered-67bda1-1320.webp"
+   }
+  ],
+  "placeholder": "data:image/webp;base64,UklGRuwAAABXRUJQVlA4IOAAAAAwBgCdASoYADQAPuVgrE2pJaSiM/ZqqSAciWUAyCAQpoWEsjc2+kEbJ6k0av2vQbBJxsadBflN7AQAAP7vv4c6RhrUdUypvaboiRv1H/7ySjDHY5oDoOYmhZiYkODrNbkk4DvnAl0DgZDs6gEdIbnwyxyIy5mhoDcTMrCynZFPH50DrtCbJaBwkbL3CIZAFUBbFewQZZpnsw3XlohNOQLIS/LyvgACNkUjvi/xU+w9bpYrUZAreEOmtzVXtylRpRpa/eJEAqNgKBoDBAdq92+T+IQKx1zAjXJq+wjGhIAAAA==",
+  "srcSize": 1392722
+ },
+ "BoxFox/Hi-fi/Parcel tracking - shipped, dark.png": {
+  "type": "image",
+  "w": 1320,
+  "h": 2868,
+  "srcset": [
+   {
+    "w": 480,
+    "file": "media/boxfox/boxfox-hi-fi-parcel-tracking-shipped-dark-5d7824-480.webp"
+   },
+   {
+    "w": 960,
+    "file": "media/boxfox/boxfox-hi-fi-parcel-tracking-shipped-dark-5d7824-960.webp"
+   },
+   {
+    "w": 1320,
+    "file": "media/boxfox/boxfox-hi-fi-parcel-tracking-shipped-dark-5d7824-1320.webp"
+   }
+  ],
+  "placeholder": "data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAAAQBgCdASoYADQAPu1krU6ppaSiLBVcyTAdiWUA0B9qAE9quI/D1xvDlGabRtgef19q2uRHXBVWKLgA/vDJJOHpvcy2NaIQ4rH7cFQP2jakZnvEHUs0I9WSiMo9putCrckbDXNAc/MFoWB22Kaxz6qTYZbBMHgtzBX1kZKEYBd5eYkJ0ZJnzEXEj0IMTurKDwJamWZCEslCqvKoIJw2QRyhgMfb9AHnSRxb1037cpUKZ1YeExZqWXi2VaL9lEdTdxqTHhIQAAA=",
+  "srcSize": 1377972
+ },
+ "BoxFox/Hi-fi/Parcel tracking - shipped.png": {
+  "type": "image",
+  "w": 1320,
+  "h": 2868,
+  "srcset": [
+   {
+    "w": 480,
+    "file": "media/boxfox/boxfox-hi-fi-parcel-tracking-shipped-7fad58-480.webp"
+   },
+   {
+    "w": 960,
+    "file": "media/boxfox/boxfox-hi-fi-parcel-tracking-shipped-7fad58-960.webp"
+   },
+   {
+    "w": 1320,
+    "file": "media/boxfox/boxfox-hi-fi-parcel-tracking-shipped-7fad58-1320.webp"
+   }
+  ],
+  "placeholder": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAAAQBgCdASoYADQAPuVgrE2pJaSiM/ZqqSAciWUAyngQpoWEsjc2+kEbJ6lSuOUhBnc5GD7yR2LBfoAA/u+/hzpGGtR1TKm9puiJG/Uf/vJKMMdjmgOg5iaFmJiQ4OvPEu1sZhg9ZaKPBbetozYFNEBeuu92HG39y9Xf6iFothhl7aykVztn/I5HM9cM+PZf2f4f3HyKmFdkrQzhvUoVS93GZ83oXKq8lIpOtS0Q8P6hNhw36bWQkcxBnho+gsVV3d6DoOxZeSBPsl6imqyQAAAA",
+  "srcSize": 1379884
+ },
+ "BoxFox/Hi-fi/Parcel tracking - shipping.png": {
+  "type": "image",
+  "w": 1320,
+  "h": 2868,
+  "srcset": [
+   {
+    "w": 480,
+    "file": "media/boxfox/boxfox-hi-fi-parcel-tracking-shipping-e8d4d6-480.webp"
+   },
+   {
+    "w": 960,
+    "file": "media/boxfox/boxfox-hi-fi-parcel-tracking-shipping-e8d4d6-960.webp"
+   },
+   {
+    "w": 1320,
+    "file": "media/boxfox/boxfox-hi-fi-parcel-tracking-shipping-e8d4d6-1320.webp"
+   }
+  ],
+  "placeholder": "data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAABQBgCdASoYADQAPuleqE2pJSQiN/VYASAdCWUAyoYgABSWd4+ozoRvVGLRat1iGaHrHldRKiTbBoQ8AAD+78KRwuo3RRvrk/n45Tj2ZvUF7jvUFgd3m6jA4688OBP6wfagQDBMH+lbApamWOwf/0An6R4RzbwKpR10oo59Y4YRb1N3JTD5nEKK1NTg9yWIerz1K+K2uGlXcwF2I2zA5Fw2rz1JSD/aHQalKt6yWhH14rvG6TO3HWvVkldhmGGAAAA=",
+  "srcSize": 1366561
+ },
+ "BoxFox/Hi-fi/Settings.svg": {
+  "type": "svg",
+  "w": 440,
+  "h": 956,
+  "file": "media/boxfox/boxfox-hi-fi-settings-803a9f.svg",
+  "placeholder": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4WAoAAAAQAAAAFwAAMwAAQUxQSCIAAAABF6AgbQPGv+V2x0ZExBmIBCCwzDTfJU2M6P8EYMyyKm8AVlA4IIIAAABwBACdASoYADQAPu12sVMpp6SiqBgIATAdiWkYnyfAkFSoEHJZ7Jp1bom/gAD+78KIOyPD5O7+0VmdbRbso2NXIFVntRtrh2ErMMbsCz4t1JHQ5QUW28gCr+Ai0CyAngfmV9MZc1giIFBqCn+fyTI5hAteZK5SY6Xs3CoXXPAAAAAA",
+  "srcSize": 136213
+ },
+ "BoxFox/Hi-fi/Sign up.svg": {
+  "type": "svg",
+  "w": 440,
+  "h": 956,
+  "file": "media/boxfox/boxfox-hi-fi-sign-up-015569.svg",
+  "placeholder": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4WAoAAAAQAAAAFwAAMwAAQUxQSCIAAAABF6AgbQPGv+V2x0ZExBmIBCCwzDTfJU2M6P8EYMyyKm8AVlA4IHgAAADwBACdASoYADQAPu1qrFAppiQirAgBMB2JZQDL8f/gLYoIg0HhidzqSiFj/G3QDQAA/u+/llKiAOt8aTP/YchOPcXCPKJQQly3BxD78diMzDeRlbpsp9SMFloG1DZaAeuDdAKLrX2FpzJVRjFlyOa4T6LPhV3tAAA=",
+  "srcSize": 72394
+ },
+ "BoxFox/Low-fi/Original - History.svg": {
+  "type": "svg",
+  "w": 441,
+  "h": 956,
+  "file": "media/boxfox/boxfox-low-fi-original-history-484ccb.svg",
+  "placeholder": "data:image/webp;base64,UklGRgABAABXRUJQVlA4WAoAAAAQAAAAFwAAMwAAQUxQSD0AAAABJ6CgbRuGP+L+jUZExD/6UNRICgMOkICEk4B/Yb28I/pvtG0bF3Ub2hnkRfqxR13WAjtL//idE+z5/2sMAFZQOCCcAAAAMAUAnQEqGAA0AD7tbrFSKaYkoqgYCVkwHYlpAAAXeH2cB//OGWf1oM783yxMbO4Y7IAA/ucdo8g6tWasYMuYrCUdTB32E4Z63OBa+tFfQ8LBR6OqQ81zGUHGjr5c91wkATKnoxNpIx4GRyHUnjq8c6enWJvc0lvWD2CshNgyCGWLHrNQFRb5YeT3xFTr4duTYuP6evtDV1hAAAAA",
+  "srcSize": 360559
+ },
+ "BoxFox/Low-fi/Original - Home.svg": {
+  "type": "svg",
+  "w": 440,
+  "h": 956,
+  "file": "media/boxfox/boxfox-low-fi-original-home-ec921f.svg",
+  "placeholder": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4WAoAAAAQAAAAFwAAMwAAQUxQSCAAAAABF0CQbePPvO3XiIg4gUgAAstM813SxIj+TwDGLKvyBlZQOCB8AAAAkAQAnQEqGAA0AD7taK5SKaUkIqgYCqkwHYlpAAAVJ3YvAKvCK5qdwzg6zuAAAP7WFcCI8ZH+JMjyP7BU/7YQoW35vfA3q/k1mXWWB8sHwzBiMEK8qR51REiennBAefvXviiYgAMiX21noKqb5tUyHAIXjqNiI1XBoAAAAA==",
+  "srcSize": 318810
+ },
+ "BoxFox/Low-fi/Original - New parcel.svg": {
+  "type": "svg",
+  "w": 440,
+  "h": 956,
+  "file": "media/boxfox/boxfox-low-fi-original-new-parcel-fef062.svg",
+  "placeholder": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4WAoAAAAQAAAAFwAAMwAAQUxQSCAAAAABF0CQbePPvO3XiIg4gUgAAstM813SxIj+TwDGLKvyBlZQOCBeAAAA0AQAnQEqGAA0AD7tZq9RKaUkIrAUCAEwHYlpAAAXk7uL216fT5IdZpgsKRfYqAAA/ucZpFYblmYdJbxlZ0FFvwNmQsRKJgEQSHgJBoz8CvYvgjgxao7ltaDgqZSAAA==",
+  "srcSize": 100808
+ },
+ "BoxFox/Low-fi/Original - Notifications.svg": {
+  "type": "svg",
+  "w": 440,
+  "h": 956,
+  "file": "media/boxfox/boxfox-low-fi-original-notifications-93f252.svg",
+  "placeholder": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4WAoAAAAQAAAAFwAAMwAAQUxQSCAAAAABF0CQbePPvO3XiIg4gUgAAstM813SxIj+TwDGLKvyBlZQOCCUAAAA0AQAnQEqGAA0AD7tbLFSqaWkoqgYCVkwHYlpJwAAAlDVg52KJTb1Yg5yKsSAOAAA/ucdo8g6tWasYMuYrCUdTB32E4Z63OBa/ohXPZPa7ltMQZ9bUz0UtmbQNmnjAHXON95dP6D9tPxEB0RS/E7v5cz28mZYrX36ggJFk3XUMpdP7zXQ+Ng2yW3+AWBI2qsKmQAAAA==",
+  "srcSize": 260649
+ },
+ "BoxFox/Low-fi/Original - Parcel details.svg": {
+  "type": "svg",
+  "w": 440,
+  "h": 956,
+  "file": "media/boxfox/boxfox-low-fi-original-parcel-details-254a82.svg",
+  "placeholder": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4WAoAAAAQAAAAFwAAMwAAQUxQSCAAAAABF0CQbePPvO3XiIg4gUgAAstM813SxIj+TwDGLKvyBlZQOCBeAAAAsAQAnQEqGAA0AD7tbqxOqackIjAYCAEwHYlpAAApyT63p83MT+NeMuikCOXJgAD+1hXAiPGUa8qkm8gcAcsw+J+7Q7h7WxtEIapUZcWXbtGgz0p+n095fCL3pAAAAA==",
+  "srcSize": 110845
+ },
+ "BoxFox/Low-fi/Revisit - Home, delivered.svg": {
+  "type": "svg",
+  "w": 440,
+  "h": 956,
+  "file": "media/boxfox/boxfox-low-fi-revisit-home-delivered-2d175e.svg",
+  "placeholder": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4WAoAAAAQAAAAFwAAMwAAQUxQSCAAAAABF0CQbePPvO3XiIg4gUgAAstM813SxIj+TwDGLKvyBlZQOCBqAAAAEAUAnQEqGAA0AD7taKxPqaYkIiQO2TAdiWkAABV9tYKnMoPJDWlN96RVo6gHACrGAAD+1hXAiPGubSrDzUZgd7wb6Hs3lrIH8Cui7kYqYQMlZCTVjv7/lIYwmCyXynK3WR/0pnLNYAAAAA==",
+  "srcSize": 294946
+ },
+ "BoxFox/Low-fi/Revisit - Home, shipments.svg": {
+  "type": "image",
+  "w": 1320,
+  "h": 2868,
+  "srcset": [
+   {
+    "w": 480,
+    "file": "media/boxfox/boxfox-low-fi-revisit-home-shipments-0c11af-480.webp"
+   },
+   {
+    "w": 960,
+    "file": "media/boxfox/boxfox-low-fi-revisit-home-shipments-0c11af-960.webp"
+   },
+   {
+    "w": 1320,
+    "file": "media/boxfox/boxfox-low-fi-revisit-home-shipments-0c11af-1320.webp"
+   }
+  ],
+  "placeholder": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAABwBQCdASoYADQAPu1qrVIppaQiqBgKqTAdiWkAABUAajOMsm5h3pkhXhjIuinRewRt8AAAAP7HZSuJH/4974H4NRWEajLEXvh589MXOTTpwcpeKey5oEu66r36lQoJO0R0CimXHrvEi3of9OxjSOehuyWAAAAA",
+  "srcSize": 433451
+ },
+ "BoxFox/Low-fi/Revisit - New parcel, not found.svg": {
+  "type": "svg",
+  "w": 440,
+  "h": 956,
+  "file": "media/boxfox/boxfox-low-fi-revisit-new-parcel-not-found-742327.svg",
+  "placeholder": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4WAoAAAAQAAAAFwAAMwAAQUxQSCAAAAABF0CQbePPvO3XiIg4gUgAAstM813SxIj+TwDGLKvyBlZQOCBuAAAAMAUAnQEqGAA0AD7tbK1QKaYkIrAUCAEwHYlpAM+gCJfQJoeX/jo0eWSLYqEUXj6AORAA/ucZpF3834AqMjKs2lYwUnQa4S7QRnOJov3fAOShhLu2CeFjgTcSFjzD6MsODqniw8qEZ+gY0al+AAA=",
+  "srcSize": 232706
+ },
+ "BoxFox/Low-fi/Revisit - Notifications.svg": {
+  "type": "svg",
+  "w": 440,
+  "h": 956,
+  "file": "media/boxfox/boxfox-low-fi-revisit-notifications-9d42a5.svg",
+  "placeholder": "data:image/webp;base64,UklGRuQAAABXRUJQVlA4WAoAAAAQAAAAFwAAMwAAQUxQSCAAAAABF0CQbePPvO3XiIg4gUgAAstM813SxIj+TwDGLKvyBlZQOCCeAAAAsAQAnQEqGAA0AD7tbKtOqaajoiwaqzEwHYlpAFMABLvI1XVopS8OAUAmhr/sAAD+8DOboUpT8k4Pl2+Tpw/z9SpCX8J8A/SCpioFujJk2RxXcLKGXDC1RTHRa6b0awA2fMA4bbNGEfzCmyLyEIxjcxyVvdAgnWOTFgGgPRF0B10/n5P2vy2L8MFw3j0rf/j9oa7tcyjAuC/nsTAAAAA=",
+  "srcSize": 196550
+ },
+ "BoxFox/Low-fi/Revisit - Parcel details.svg": {
+  "type": "svg",
+  "w": 440,
+  "h": 956,
+  "file": "media/boxfox/boxfox-low-fi-revisit-parcel-details-a6989a.svg",
+  "placeholder": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4WAoAAAAQAAAAFwAAMwAAQUxQSCAAAAABF0CQbePPvO3XiIg4gUgAAstM813SxIj+TwDGLKvyBlZQOCCAAAAAsAUAnQEqGAA0AD7lZKlNqSYkIjP2aqkgHIlpAAApST8u+VZ1f1mubiNbcDirm8xHWrx5bTwAAP7WFcCo8nhboIWHuOTFvoSj0hEP0A4mGPo8lEe/i/gwbO0jviQgJTgsbh6cf7r04lwRHxkoHfPr2TkoRy1ydNYb1PaZnzaMAAA=",
+  "srcSize": 184158
+ },
+ "BoxFox/Pax/Pax delivered.svg": {
+  "type": "svg",
+  "w": 140,
+  "h": 276,
+  "file": "media/boxfox/boxfox-pax-pax-delivered-fabf23.svg",
+  "placeholder": "data:image/webp;base64,UklGRqQDAABXRUJQVlA4WAoAAAAQAAAAFwAALgAAQUxQSDwCAAABoHPb1rHtlb4/23Zss2Nnp8tIa9tOKtu2beO1bfuxn9uruPEkIiZA0vkH6n/+KXlDlJWn7wmr7ul7ImT+o025S0MWtvcYvdcEzP+prab5ypD5jWV3tnerNF93VhXouSJErw1B/6sXf/vzY+0jjDaeF3bi6CjuCDDdRSbWekiY3ukotOHvpqfta0Xc3u+lAhjq/25bFH1K+LvzFXVdU6ahP8D7W5Hvn4s1tpvQZ4yOHxNl/mBrLG8DdI1bL0Q5vlBN96AHUzPtfB7lduI9GM20x80B3ovyEhR63dmxGC0ez0X5DWhyHPJeJ7wRYXU9UIW/HX5dFnZdCqgLaIbiq2FVgD0d0AjkLwg6Z46cRbPPbpubhR+DfsPfGAOS3TDOyCm+lWPkHJjoAAaALvhlmaQLZwissnCKwAgYD0t6BnBdaG234mWwe4A2SZfkYAowembHgdIUMLJOWjQFeQuGpzGBeBGI7SfpL7CBFjDAKgL0b5H0E5imQRV4eEbM17tA0u9Q8EymAbw8/jpJ+gPIQpuPyYBvfA2Q6oNuSOIkAz7SPKkeRmdgGIqYVsAfz/8rXT3FMJRLpLNYFJLpTMLC3KJ5X5OCSRgHEo5nuR5wq3TkzBwMQRxcj9BnJX0RgwTM4LiEvy5pbRfEIF3wiPiDJPXDtFlwifynpJuAjEOFV0n6FLwSFTprJR3SNtREpZYCz5/NVGDcFXTajBWtZoWC51/2eWshbPwkRV1xSy/2aEPCm71SFa6/+uwFkhYoFFZQOCBCAQAAUAcAnQEqGAAvAD7tZKhNqaWjojAIATAdiWwAsR/CwI94OaBrZZ2HKrMZK4ABuv5dxlUB1KNJBizRP0z0NH9hsVMWAADzjQUnMaskpC3KlXL0WLEbaR+yhLbChFnPEPW1svwPn+mUlf7YDKtRApH3Pjnlky2wBT5UTW91nhcQY/Y18nRUDSBlcu/aWrKYa8ZJMkiWnuttEugHLsuoa+13WIFnVo/8ZJo8+JqXSU0Ysl3ln0p2vKkgnonIxw1PfL+XaVD8RlHQXkfUnr05OJtpiyJkoLxkmut1PoykUxr+ek10prGvDw/gC6l5b2BCdt1MRqzRCnXyJjYctLusXdqwSN7K9wUKFY7KPoI6f6itKpqmyApxnpDzmFMh196Q1irVYM9qbJc2bd+GMSYJmduS7rCqDvgpTuqypxi7xAT5bwXMAA==",
+  "srcSize": 161135
+ },
+ "BoxFox/Pax/Pax shipped.svg": {
+  "type": "svg",
+  "w": 310,
+  "h": 177,
+  "file": "media/boxfox/boxfox-pax-pax-shipped-4676f6.svg",
+  "placeholder": "data:image/webp;base64,UklGRoQBAABXRUJQVlA4WAoAAAAQAAAAFwAADQAAQUxQSNIAAAABgLNt2/lV/P3/Z5tjkzl6aqqtrdG2N2vvP2XXF6jRtm3bxnvn3oiYAPzXCh5ukGndFZTYKsV3bKB2QFOGXffx8oCNDKhWD95Lvnn+zaRo/2z8aloPQPtcZ5R7cIkq3sXGLWfv/oDiabYMQAd/fbsn39fIh9IyWwCWNz88CJK8Iseq8LP7IckH/nhCDrQlRBYZAl6vJyu3ZyRfBfl8x3fyga877hploxdPbxQ3V/ekWHle2Hsij7a7AagHluekVWTbJ+SGQLeRy/6P75CoEQCE9gFWUDggjAAAAJAEAJ0BKhgADgA+7WKpTamlo6IwCAEwHYlsAJ0vAZQGL/gQZ3+3ZdQMH2JgQADWvRpEGSkgzzax/fuEdK2mWUnxt9Ztm5iXCTDKyDUS7lSr9pPrCIovPtk/z/xDStHpxm/5WF32CirrnRf+Msog4f+no21vKUoa2hAHEWgHhZdrzRqHdJbpwCdZyfgA",
+  "srcSize": 146212
+ },
+ "BoxFox/Pax/Pax shipping.svg": {
+  "type": "svg",
+  "w": 283,
+  "h": 233,
+  "file": "media/boxfox/boxfox-pax-pax-shipping-ac1800.svg",
+  "placeholder": "data:image/webp;base64,UklGRs4BAABXRUJQVlA4WAoAAAAQAAAAFwAAEwAAQUxQSAUBAAABkGvb1rFnO7btdElrm50q26xs28kFfCOlUdm2bTu/zRO+33sJETEB4FbFBpAPBovGpwmo7mbD+tNOwdg8G7xdO/R/io8F5NLN9Y4LdwLJn08nRhYaRRkJO8eULtDuP5qrS+Rh4MI5p5fHR1/DwVCi7Q+9/Es3y5O1TBLp7dm9LQ6T6je+/1vxHjpQe0vn6M9r3+5v6133jnxeM/tKy9+J6CfHRLr4cjN25H0uAL7m//8HjC1a/tMfHwB20yW8/p2+4Fmn7yEAnD/8vPiuCzSsagI2xYpTdKYIACk023pVLuOgLYqX8YNpeKl2sa9n2He52CoELj0pGwDUwDVPwaYHWA4pZAYAVlA4IKIAAABQBQCdASoYABQAPu1opU2ppqMiMBgMATAdiWwAtwFAqQAgaCUGa/HNjCQVEpprKjRsTAAA/vd5cr43t77+er0uiGKATM8nBMpg6JBYvZhLSGmhhB32LZaPkoeCB7aIOQlVbkMP0+tD+Ozmt3Q0l9hrEFQ8ZYYpnyqFjdqRd3OsO98x4aqHf0K8gWD/nfvVIqDH+zWMdOTBs189j1EBHNiAAAA=",
+  "srcSize": 210373
+ },
  "FriendlyFeathers/FriendlyFeathers Update 12-1-2025/Slide24.PNG": {
   "type": "image",
   "w": 1280,

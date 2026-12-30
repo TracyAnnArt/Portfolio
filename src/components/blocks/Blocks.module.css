@@ -404,3 +404,15 @@
   height: 100%;
   border: 0;
 }
+
+/* ---------- phone screens in a split ---------- */
+.screens {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-s);
+}
+.screens > * {
+  flex: 0 1 15rem;
+  min-width: 0;
+  align-content: start;
+}

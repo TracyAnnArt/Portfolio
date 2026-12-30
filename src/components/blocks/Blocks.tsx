@@ -5,6 +5,9 @@ import { Video } from '../Video';
 import { Compare } from '../Compare';
 import { Reveal } from '../Reveal';
 import { useLightbox } from '../Lightbox';
+import { Chart } from './Chart';
+import { Journey } from './Journey';
+import { Swatches } from './Swatches';
 import { Usability } from './Usability';
 import styles from './Blocks.module.css';
 
@@ -125,7 +128,13 @@ export function BlockView({ block }: { block: Block }) {
         <Reveal className={`${styles.split} ${block.reverse ? styles.reverse : ''}`}>
           <Text heading={block.heading} kicker={block.kicker} body={block.body} />
           <div className={styles.splitMedia}>
-            {'image' in block.media ? (
+            {'screens' in block.media ? (
+              <div className={styles.screens}>
+                {block.media.screens.map((s, i, all) => (
+                  <Zoomable key={s.src} images={all} index={i} sizes="(min-width: 64rem) 18vw, 45vw" />
+                ))}
+              </div>
+            ) : 'image' in block.media ? (
               <Zoomable images={[block.media.image]} index={0} sizes="(min-width: 64rem) 40vw, 90vw" />
             ) : (
               <Video src={block.media.video.src} label={block.media.video.label} className={styles.media} />
@@ -198,6 +207,12 @@ export function BlockView({ block }: { block: Block }) {
           </article>
         </Reveal>
       );
+    case 'chart':
+      return <Chart block={block} />;
+    case 'journey':
+      return <Journey block={block} />;
+    case 'swatches':
+      return <Swatches block={block} />;
     case 'usability':
       return <Usability block={block} />;
     case 'prototype':
