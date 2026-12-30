@@ -39,7 +39,8 @@ export type Block =
       heading?: string;
       kicker?: string;
       body: string[];
-      media: { image: ImageRef } | { video: VideoRef };
+      /** `screens` shows one or two phone screens side by side at a readable size. */
+      media: { image: ImageRef } | { video: VideoRef } | { screens: ImageRef[] };
       reverse?: boolean;
     }
   | { type: 'list'; heading?: string; items: { title: string; body: string }[] }
@@ -68,6 +69,19 @@ export type Block =
       sus?: { score: number; n: number };
       findings: { found: string; changed: string; image?: ImageRef }[];
     }
+  /** Survey result as labeled bars. Only use figures stated in the source; explain gaps in `note`. */
+  | { type: 'chart'; heading: string; intro?: string; items: { label: string; percent: number }[]; note?: string }
+  /** A persona's journey as a delivery route: pick a stop to see that stage. */
+  | {
+      type: 'journey';
+      heading: string;
+      intro?: string;
+      stops: { name: string; action: string; tasks: string[]; feeling: string; opportunity: string }[];
+      /** Decorative figure that moves along the route: at the first stop, on the way, and at the last. */
+      runner: { start: string; moving: string; end: string };
+    }
+  /** Color palette, grouped by role. */
+  | { type: 'swatches'; heading?: string; groups: { name: string; colors: { name: string; hex: string; use?: string }[] }[] }
   /** Clickable Figma prototype. `url` is the share link (figma.com/proto/...), viewable by anyone with it. */
   | { type: 'prototype'; heading?: string; url: string; title: string; poster?: ImageRef };
 

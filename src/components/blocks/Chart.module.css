@@ -1,0 +1,33 @@
+.card {
+  display: grid;
+  gap: var(--space-s);
+  padding: var(--space-m);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--surface);
+}
+.heading {
+  font-size: var(--step-2);
+}
+.rows {
+  display: grid;
+  gap: var(--space-s);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.label {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-s);
+  margin-bottom: 0.4rem;
+}
+.note {
+  max-width: 62ch;
+  color: var(--muted);
+  font-size: var(--step--1);
+}
+/* the leading answers stay solid; the rest step back */
+.minor {
+  background: color-mix(in srgb, var(--olive) 72%, var(--surface));
+}
